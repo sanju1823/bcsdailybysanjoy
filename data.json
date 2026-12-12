@@ -1,175 +1,100 @@
 {
-  "date": "11 December 2026",
+  "date": "12 December 2026",
   "questions": [
     {
       "id": 1,
-      "category": "খেলাধুলা",
-      "question": "সম্প্রতি কোন ফুটবল ক্লাবটি আপিল খারিজ হওয়ার প্রেক্ষিতে নজিরবিহীনভাবে ২০৭ পয়েন্ট কাটা পড়ার ঝুঁকিতে রয়েছে?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "রোহিঙ্গা গণহত্যার মামলার ক্ষেত্রে আন্তর্জাতিক আদালত (World Court) সম্প্রতি কোন দেশের আপত্তি প্রত্যাখ্যান করেছে?",
       "options": [
-        "ক) লিভারপুল",
-        "খ) ম্যানচেস্টার ইউনাইটেড",
-        "গ) ম্যানচেস্টার সিটি",
-        "ঘ) চেলসি"
+        "ক) বাংলাদেশ",
+        "খ) থাইল্যান্ড",
+        "গ) মিয়ানমার",
+        "ঘ) চীন"
       ],
-      "answer": "গ) ম্যানচেস্টার সিটি",
-      "explanation": "ম্যানচেস্টার সিটির বিরুদ্ধে আপিল খারিজ হলে তারা নজিরবিহীন শাস্তির মুখে পড়তে পারে। ফুটবল ইতিহাসে পয়েন্ট কর্তন একটি গুরুতর শাস্তি।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/sports/football/6rsvfb9nhm"
+      "answer": "গ) মিয়ানমার",
+      "explanation": "রোহিঙ্গা গণহত্যার মামলার প্রেক্ষিতে মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে আন্তর্জাতিক আদালত। আন্তর্জাতিক বিচার আদালত (ICJ) রাষ্ট্রসমূহের মধ্যকার আইনি বিরোধ নিষ্পত্তি করে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 2,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন আন্তর্জাতিক আদালতে চলমান রয়েছে?",
+      "category": "খেলাধুলা",
+      "question": "সম্প্রতি বিশ্বের দ্বিতীয় উচ্চতম পর্বতশৃঙ্গ K2 জয় করা প্রথম বাংলাদেশি কে?",
       "options": [
-        "ক) আইসিজে (ICJ)",
-        "খ) আইসিসি (ICC)",
-        "গ) জাতিসংঘ নিরাপত্তা পরিষদ",
-        "ঘ) ইউরোপীয় আদালত"
+        "ক) বাশিতে নাজরীন",
+        "খ) ওয়াসফিয়া নাজরীন",
+        "গ) অলি আহমেদ",
+        "ঘ) নিশাত মজুমদার"
       ],
-      "answer": "ক) আইসিজে (ICJ)",
-      "explanation": "রোহিঙ্গা গণহত্যার মামলাটি আন্তর্জাতিক আদালতের (World Court/ICJ) মাধ্যমে অগ্রসর হচ্ছে। ICJ হলো জাতিসংঘের প্রধান বিচার বিভাগীয় সংস্থা।",
+      "answer": "খ) ওয়াসফিয়া নাজরীন",
+      "explanation": "ওয়াসফিয়া নাজরীন প্রথম বাংলাদেশি হিসেবে পাকিস্তানের K2 শৃঙ্গ জয় করেন। K2 হলো বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ।",
       "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 3,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "সম্প্রতি ইসরায়েলের প্রধানমন্ত্রী হিসেবে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়েছেন কে?",
+      "question": "সার্বিয়ার কোন শহরে গোলাবারুদ কারখানায় ভয়াবহ বিস্ফোরণ ঘটেছে?",
       "options": [
-        "ক) বেনিয়ামিন নেতানিয়াহু",
-        "খ) গাদি আইজেনকোট",
-        "গ) ইয়াহইয়া হান্টাহ",
-        "ঘ) নাফতালি বেনেট"
+        "ক) জুরিখ",
+        "খ) বেলগ্রেড",
+        "গ) প্যারিস",
+        "ঘ) মস্কো"
       ],
-      "answer": "খ) গাদি আইজেনকোট",
-      "explanation": "ইসরায়েলের অমীমাংসিত সাধারণ নির্বাচনের পর গাদি আইজেনকোট নতুন প্রধানমন্ত্রী হিসেবে দায়িত্ব গ্রহণ করেছেন।",
+      "answer": "খ) বেলগ্রেড",
+      "explanation": "সার্বিয়ার রাজধানী বেলগ্রেডের কাছে একটি গোলাবারুদ কারখানায় ভয়াবহ বিস্ফোরণ ঘটেছে। বেলগ্রেড হলো সার্বিয়ার রাজধানী।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crkgv40q0k3yo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cq62p90nd7xno"
     },
     {
       "id": 4,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বাংলাদেশের প্রথম পর্বতারোহী হিসেবে বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ কোনটি জয় করেছেন?",
+      "question": "গঙ্গা পানি চুক্তি নবায়ন সংক্রান্ত বিষয়ে কোন দুটি দেশের মধ্যে আলোচনা চলমান?",
       "options": [
-        "ক) মাউন্ট এভারেস্ট",
-        "খ) কাঞ্চনজঙ্ঘা",
-        "গ) কে-টু (K2)",
-        "ঘ) লোটসে"
+        "ক) ভারত ও বাংলাদেশ",
+        "খ) ভারত ও নেপাল",
+        "গ) বাংলাদেশ ও নেপাল",
+        "ঘ) ভারত ও পাকিস্তান"
       ],
-      "answer": "গ) কে-টু (K2)",
-      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের কে-টু (K2) পর্বতশৃঙ্গ জয় করে বাংলাদেশের প্রথম নাগরিক হিসেবে ইতিহাস গড়েছেন।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
+      "answer": "ক) ভারত ও বাংলাদেশ",
+      "explanation": "গঙ্গা পানি চুক্তি ১২ই ডিসেম্বরের মধ্যে নবায়ন করার বিষয়ে ভারত ও বাংলাদেশের মধ্যে আলোচনা চলছে। গঙ্গা নদী হিমালয় থেকে উৎপন্ন হয়ে ভারত ও বাংলাদেশ দিয়ে প্রবাহিত হয়।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o"
     },
     {
       "id": 5,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "গঙ্গা পানি বণ্টন চুক্তির সাথে নিচের কোন বাঁধটি সরাসরি সম্পৃক্ত?",
+      "question": "সম্প্রতি বাংলাদেশের আকাশসীমায় কত ফুট উচ্চতায় একটি অজ্ঞাত উড়ন্ত বস্তু শনাক্ত করা হয়েছে?",
       "options": [
-        "ক) তেলাপালা বাঁধ",
-        "খ) ফারাক্কা ব্যারাজ",
-        "গ) হীরাকুঁদ বাঁধ",
-        "ঘ) ভরতপুর বাঁধ"
+        "ক) ২০,০০০ ফুট",
+        "খ) ২২,০০০ ফুট",
+        "গ) ২৫,০০০ ফুট",
+        "ঘ) ৩০,০০০ ফুট"
       ],
-      "answer": "খ) ফারাক্কা ব্যারাজ",
-      "explanation": "ফারাক্কা ব্যারাজ চালুর পর থেকে গঙ্গা ও পদ্মা নদীর পানি প্রবাহ নিয়ে বাংলাদেশ ও ভারতের মধ্যে দীর্ঘদিনের বিতর্ক রয়েছে।",
+      "answer": "খ) ২২,০০০ ফুট",
+      "explanation": "আইএসপিআর জানায়, বাংলাদেশের আকাশসীমায় ২২ হাজার ফুট উচ্চতায় একটি অজ্ঞাত উড়ন্ত বস্তু শনাক্ত করে বিমান বাহিনী তা ভূপাতিত করেছে।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cw7v2y107pqro?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c94gn6p06yyxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 6,
-      "category": "অর্থনীতি",
-      "question": "সম্প্রতি কোন অধিদপ্তরের অনলাইন সার্ভার বন্ধ থাকার কারণে সঞ্চয়পত্রের গ্রাহকরা মুনাফা ও টাকা ভাঙাতে সমস্যার সম্মুখীন হচ্ছেন?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "কেএনএফ (KNF)-এর হাতে জিম্মি হওয়া ব্যক্তিদের উদ্ধারে কোন মন্ত্রণালয়ের সংসদীয় স্থায়ী কমিটি সুপারিশ করেছে?",
       "options": [
-        "ক) বাংলাদেশ ব্যাংক",
-        "খ) জাতীয় সঞ্চয় অধিদপ্তর",
-        "গ) জাতীয় রাজস্ব বোর্ড",
-        "ঘ) অর্থ মন্ত্রণালয়"
+        "ক) স্বরাষ্ট্র মন্ত্রণালয়",
+        "খ) পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয়",
+        "গ) প্রতিরক্ষা মন্ত্রণালয়",
+        "ঘ) পররাষ্ট্র মন্ত্রণালয়"
       ],
-      "answer": "খ) জাতীয় সঞ্চয় অধিদপ্তর",
-      "explanation": "জাতীয় সঞ্চয় অধিদপ্তরের সার্ভার বন্ধ থাকায় সঞ্চয়পত্র কেনা বা মেয়াদপূর্তি হওয়া সঞ্চয়পত্র ভাঙাতে গ্রাহকরা সমস্যায় পড়েছেন।",
+      "answer": "খ) পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয়",
+      "explanation": "পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয় সম্পর্কিত সংসদীয় স্থায়ী কমিটি কেএনএফ-এর হাতে জিম্মি তিনজনকে উদ্ধারে কূটনৈতিক ও সামরিক কৌশল ব্যবহারের সুপারিশ করেছে।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cry49e5e4d2no?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cv4gn3jyp94po?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 7,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বর্তমানে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী হিসেবে কে দায়িত্ব পালন করছেন?",
-      "options": [
-        "ক) আহসানুল হক মান্না",
-        "খ) নাসরুল হামিদ",
-        "গ) আসাদুজ্জামান খান",
-        "ঘ) তৌহিদ কবির"
-      ],
-      "answer": "খ) নাসরুল হামিদ",
-      "explanation": "নাসরুল হামিদ বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী হিসেবে বিদ্যুৎ বিভাজন বা লোডশেডিং পরিস্থিতি মূল্যায়ন করছেন।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
-    },
-    {
-      "id": 8,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "কে-টু (K2) পর্বতশৃঙ্গটি কোন দেশে অবস্থিত?",
-      "options": [
-        "ক) নেপাল",
-        "খ) চীন",
-        "গ) পাকিস্তান",
-        "ঘ) ভারত"
-      ],
-      "answer": "গ) পাকিস্তান",
-      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের কে-টু পর্বতশৃঙ্গ জয় করেছেন। এটি বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বত।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
-    },
-    {
-      "id": 9,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা ইস্যুতে কোন রাষ্ট্রটির বিরুদ্ধে আন্তর্জাতিক আদালতে গণহত্যার অভিযোগ রয়েছে?",
-      "options": [
-        "ক) ভারত",
-        "খ) মিয়ানমার",
-        "গ) থাইল্যান্ড",
-        "ঘ) শ্রীলঙ্কা"
-      ],
-      "answer": "খ) মিয়ানমার",
-      "explanation": "রোহিঙ্গা সংখ্যালঘু সম্প্রদায়ের ওপর নির্যাতনের কারণে মিয়ানমারের বিরুদ্ধে গণহত্যার মামলাটি চলমান।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
-    },
-    {
-      "id": 10,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "ফারাক্কা ব্যারাজের কারণে কোন নদীটি শুকিয়ে যাওয়ার প্রধান অভিযোগ রয়েছে?",
-      "options": [
-        "ক) যমুনা",
-        "খ) মেঘনা",
-        "গ) পদ্মা",
-        "ঘ) ব্রহ্মপুত্র"
-      ],
-      "answer": "গ) পদ্মা",
-      "explanation": "ফারাক্কা ব্যারাজ চালুর পর থেকে বাংলাদেশের পদ্মা নদীর পানি প্রবাহ ও শুকিয়ে যাওয়ার সমস্যা নিয়ে দীর্ঘস্থায়ী বিতর্ক রয়েছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cw7v2y107pqro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": 11,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "ইসরায়েলের নতুন সরকার কোন সংকটগুলো মোকাবিলা করার জন্য গঠিত হয়েছে?",
-      "options": [
-        "ক) ইরান যুদ্ধ ও গাজা সংকট",
-        "খ) ইউক্রেন যুদ্ধ",
-        "গ) লেবানন সংকট",
-        "ঘ) সিরিয়া সংকট"
-      ],
-      "answer": "ক) ইরান যুদ্ধ ও গাজা সংকট",
-      "explanation": "গাদি আইজেনকোটের নেতৃত্বাধীন ইসরায়েলি সরকার ইরান যুদ্ধ এবং গাজা সংকটসহ গুরুত্বপূর্ণ বিষয়গুলো মোকাবিলা করতে কাজ করছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crkgv40q0k3yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": 12,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বিদ্যুৎ বিভাজন বা লোডশেডিং পরিস্থিতি মূল্যায়নের জন্য কত সময়ের সময় চেয়েছেন বিদ্যুৎ প্রতিমন্ত্রী?",
+      "question": "সম্প্রতি বিদ্যুৎ বিভ্রাট ও বিদ্যুৎ সরবরাহ সংক্রান্ত পরিস্থিতি মূল্যায়নে কত সময়ের সময় চেয়েছেন বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ প্রতিমন্ত্রী নাসরুল হামিদ?",
       "options": [
         "ক) ৩ দিন",
         "খ) ১ সপ্তাহ",
@@ -177,129 +102,205 @@
         "ঘ) ১ মাস"
       ],
       "answer": "খ) ১ সপ্তাহ",
-      "explanation": "বিদ্যুৎ বিভাগ সারা দেশে নির্ধারিত সময় অনুযায়ী বিদ্যুৎ বিভাজন করতে না পারায় প্রতিমন্ত্রী নাসরুল হামিদ এক সপ্তাহ সময় চেয়েছেন।",
+      "explanation": "বিদ্যুৎ বিভ্রাট ও শিডিউল অনুযায়ী লোডশেডিং নিশ্চিত করতে পরিস্থিতি মূল্যায়নের জন্য প্রতিমন্ত্রী নাসরুল হামিদ এক সপ্তাহ সময় চেয়েছেন।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
+    },
+    {
+      "id": 8,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "আন্তর্জাতিক আদালতের (World Court) সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "ক) নিউ ইয়র্ক",
+        "খ) জেনেভা",
+        "গ) দ্য হেগ",
+        "ঘ) প্যারিস"
+      ],
+      "answer": "গ) দ্য হেগ",
+      "explanation": "রোহিঙ্গা গণহত্যার মামলার শুনানি হচ্ছে আন্তর্জাতিক আদালতে (ICJ)। আইসিজে বা আন্তর্জাতিক বিচার আদালতের সদর দপ্তর নেদারল্যান্ডের দ্য হেগে অবস্থিত।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
+    },
+    {
+      "id": 9,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "আইএসপিআর (ISPR)-এর পূর্ণরূপ কী?",
+      "options": [
+        "ক) Inter-Services Public Relations",
+        "খ) International Service of Public Relations",
+        "গ) Inter-Service Press Relations",
+        "ঘ) Integrated Service of Public Relations"
+      ],
+      "answer": "ক) Inter-Services Public Relations",
+      "explanation": "আইএসপিআর (ISPR) হলো আন্তঃবাহিনী জনসংযোগ পরিদপ্তর। এটি সশস্ত্র বাহিনীর মুখপাত্র হিসেবে কাজ করে।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c94gn6p06yyxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 10,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "পার্বত্য চট্টগ্রাম এলাকার নিরাপত্তা ও শান্তি বজায় রাখার জন্য কোন সংস্থাটির তৎপরতা বৃদ্ধি পেয়েছে?",
+      "options": [
+        "ক) কেএনএফ",
+        "খ) ইউএনপিরা",
+        "গ) বিজিবি",
+        "ঘ) র‍্যাব"
+      ],
+      "answer": "ক) কেএনএফ",
+      "explanation": "কেএনএফ (KNF) একটি সশস্ত্র গোষ্ঠী যার হাতে বর্তমানে জিম্মি থাকা ব্যক্তিদের উদ্ধার নিয়ে সংসদীয় কমিটি আলোচনা করেছে।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cv4gn3jyp94po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 11,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "K2 পর্বতশৃঙ্গটি কোন দেশে অবস্থিত?",
+      "options": [
+        "ক) নেপাল",
+        "খ) চীন",
+        "গ) পাকিস্তান",
+        "ঘ) ভারত"
+      ],
+      "answer": "গ) পাকিস্তান",
+      "explanation": "ওয়াসফিয়া নাজরীন পাকিস্তানের K2 শৃঙ্গ জয় করেছেন। K2 হলো কারাকোরাম পর্বতশ্রেণির একটি অংশ।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
+    },
+    {
+      "id": 12,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের বর্তমান প্রতিমন্ত্রী কে?",
+      "options": [
+        "ক) আসাদুজ্জামান খান",
+        "খ) নাসরুল হামিদ",
+        "গ) তৌকির আহমেদ",
+        "ঘ) আব্দুল্লাহ আল মামুন"
+      ],
+      "answer": "খ) নাসরুল হামিদ",
+      "explanation": "নাসরুল হামিদ বর্তমানে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের প্রতিমন্ত্রী হিসেবে দায়িত্ব পালন করছেন।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
     },
     {
       "id": 13,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "নারীদের হরমোনজনিত সমস্যা PCOS এর পূর্ণরূপ কী?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন ধরনের আন্তর্জাতিক অপরাধ হিসেবে বিবেচিত?",
       "options": [
-        "ক) Polycystic Ovary Syndrome",
-        "খ) Pelvic Cystic Organ Syndrome",
-        "গ) Primary Cystic Ovary Syndrome",
-        "ঘ) Poly-Ovarian System"
+        "ক) যুদ্ধাপরাধ",
+        "খ) মানবতার বিরুদ্ধে অপরাধ",
+        "গ) গণহত্যা",
+        "ঘ) আগ্রাসন"
       ],
-      "answer": "ক) Polycystic Ovary Syndrome",
-      "explanation": "PCOS হলো একটি হরমোনজনিত সমস্যা যা নারীদের প্রজনন স্বাস্থ্যের ওপর প্রভাব ফেলে।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/video/lkhvpl1cev"
+      "answer": "গ) গণহত্যা",
+      "explanation": "রোহিঙ্গাদের ওপর মিয়ানমার সরকারের কর্মকাণ্ডকে আন্তর্জাতিক আদালতে 'Genocide' বা গণহত্যা হিসেবে বিচার করা হচ্ছে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 14,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বেনিয়ামিন নেতানিয়াহু ইসরায়েলের কোন পদের প্রধান ছিলেন?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু ভূপাতিত করার দায়িত্ব পালন করেছে কোন বাহিনী?",
       "options": [
-        "ক) প্রেসিডেন্ট",
-        "খ) প্রধানমন্ত্রী",
-        "গ) প্রতিরক্ষামন্ত্রী",
-        "ঘ) অর্থমন্ত্রী"
+        "ক) সেনাবাহিনী",
+        "খ) নৌবাহিনী",
+        "গ) বিমান বাহিনী",
+        "ঘ) উপকূলীয় রক্ষী বাহিনী"
       ],
-      "answer": "খ) প্রধানমন্ত্রী",
-      "explanation": "বেনিয়ামিন নেতানিয়াহু ইসরায়েলের দীর্ঘমেয়াদী প্রধানমন্ত্রী ছিলেন, যাকে গাদি আইজেনকোাট প্রতিস্থাপন করেছেন।",
+      "answer": "গ) বিমান বাহিনী",
+      "explanation": "আইএসপিআর জানিয়েছে, অজ্ঞাত উড়ন্ত বস্তু শনাক্ত হওয়ার পর বাংলাদেশ বিমান বাহিনী সফলভাবে তা ভূপাতিত করেছে।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crkgv40q0k3yo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c94gn6p06yyxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 15,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "জাতীয় সঞ্চয় অধিদপ্তরের সার্ভার ডাউন থাকায় গ্রাহকরা কোন সুবিধাটি পাচ্ছেন না?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "সার্বিয়ার সাম্প্রতিক বিস্ফোরণের ফলে এলাকাটিকে কী ঘোষণা করা হয়েছে?",
       "options": [
-        "ক) নতুন সঞ্চয়পত্র কেনা",
-        "খ) মুনাফার টাকা পাওয়া",
-        "গ) সঞ্চয়পত্র ভাঙানো",
-        "ঘ) উপরের সবকটি"
+        "ক) সাধারণ নির্বাচন",
+        "খ) জরুরি অবস্থা",
+        "গ) সামরিক শাসন",
+        "ঘ) লকডাউন"
       ],
-      "answer": "ঘ) উপরের সবকটি",
-      "explanation": "সার্ভার ডাউন থাকায় গ্রাহকরা মুনাফা পাচ্ছেন না, নতুন সঞ্চয়পত্র কিনতে পারছেন না এবং মেয়াদপূর্তিতে সঞ্চয়পত্র ভাঙাতে পারছেন না।",
+      "answer": "খ) জরুরি অবস্থা",
+      "explanation": "সার্বিয়ার বেলগ্রেডের কাছে কারখানায় বিস্ফোরণের পর সেখানে জরুরি অবস্থা (State of Emergency) ঘোষণা করা হয়েছে।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cry49e5e4d2no?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cq62p90nd7xno"
     },
     {
       "id": 16,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বিশ্বের দ্বিতীয় উচ্চতম পর্বতশৃঙ্গ কোনটি?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "গঙ্গা পানি চুক্তি মূলত কোন ধরনের চুক্তির উদাহরণ?",
       "options": [
-        "ক) মাউন্ট এভারেস্ট",
-        "খ) কে-টু (K2)",
-        "গ) কাঞ্চনজঙ্ঘা",
-        "ঘ) মাউন্ট ব্ল্যাঙ্ক"
+        "ক) দ্বিপাক্ষিক চুক্তি",
+        "খ) বহুপাক্ষিক চুক্তি",
+        "গ) আঞ্চলিক চুক্তি",
+        "ঘ) আন্তর্জাতিক মানবাধিকার চুক্তি"
       ],
-      "answer": "খ) কে-টু (K2)",
-      "explanation": "কে-টু হলো বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ, যা পাকিস্তান ও চীন সীমান্তে অবস্থিত।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
+      "answer": "ক) দ্বিপাক্ষিক চুক্তি",
+      "explanation": "গঙ্গা পানি চুক্তি হলো ভারত ও বাংলাদেশের মধ্যে সম্পাদিত একটি দ্বিপাক্ষিক চুক্তি।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o"
     },
     {
       "id": 17,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা গণহত্যার মামলায় মিয়ানমারের আপত্তি কোন আদালত প্রত্যাখ্যান করেছে?",
+      "question": "কোন আন্তর্জাতিক সংস্থাটি রোহিঙ্গাদের ওপর গণহত্যা সংক্রান্ত মামলার শুনানিতে মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে?",
       "options": [
-        "ক) আন্তর্জাতিক অপরাধ আদালত",
-        "খ) ওয়ার্ল্ড কোর্ট (ICJ)",
-        "গ) জাতিসংঘ সংস্থা",
-        "ঘ) নিরাপত্তা পরিষদ"
+        "ক) জাতিসংঘ",
+        "খ) আন্তর্জাতিক বিচার আদালত",
+        "গ) মানবাধিকার কাউন্সিল",
+        "ঘ) আইসিসি"
       ],
-      "answer": "খ) ওয়ার্ল্ড কোর্ট (ICJ)",
-      "explanation": "ওয়ার্ল্ড কোর্ট মিয়ানমারের আপত্তি প্রত্যাখ্যান করে রোহিঙ্গা গণহত্যার মামলাটি পূর্ণাঙ্গভাবে শুনানির পথ প্রশস্ত করেছে।",
+      "answer": "খ) আন্তর্জাতিক বিচার আদালত",
+      "explanation": "রোহিঙ্গা গণহত্যার মামলার ক্ষেত্রে মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে আন্তর্জাতিক বিচার আদালত (ICJ/World Court)।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 18,
-      "category": "খেলাধুলা",
-      "question": "ম্যানচেস্টার সিটির শাস্তির পরিমাণ কত পয়েন্ট হতে পারে?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "পার্বত্য চট্টগ্রাম বিষয়ক সংসদীয় স্থায়ী কমিটি জিম্মিদের উদ্ধারে কোন কৌশল ব্যবহারের সুপারিশ করেছে?",
       "options": [
-        "ক) ১০০ পয়েন্ট",
-        "খ) ১৫০ পয়েন্ট",
-        "গ) ২০৭ পয়েন্ট",
-        "ঘ) ২৫০ পয়েন্ট"
+        "ক) কেবল সামরিক কৌশল",
+        "খ) কেবল কূটনৈতিক কৌশল",
+        "গ) সামাজিক, কূটনৈতিক ও সামরিক কৌশল",
+        "ঘ) অর্থনৈতিক কৌশল"
       ],
-      "answer": "গ) ২০৭ পয়েন্ট",
-      "explanation": "ম্যানচেস্টার সিটির আপিল খারিজ হলে তারা নজিরবিহীনভাবে ২০৭ পয়েন্ট কাটা পড়ার সম্মুখীন হতে পারে।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/sports/football/6rsvfb9nhm"
+      "answer": "গ) সামাজিক, কূটনৈতিক ও সামরিক কৌশল",
+      "explanation": "জিম্মিদের উদ্ধারে সামাজিক, কূটনৈতিক ও সামরিক কৌশল সমন্বিতভাবে ব্যবহারের সুপারিশ করেছে সংসদীয় কমিটি।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cv4gn3jyp94po?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 19,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "ইসরায়েলের নতুন সরকার কোন বিষয়ে গুরুত্বারোপ করছে?",
+      "question": "K2 শৃঙ্গের উচ্চতা কত?",
       "options": [
-        "ক) ইরান ও গাজা সংকট",
-        "খ) জলবায়ু পরিবর্তন",
-        "গ) অর্থনৈতিক সংস্কার",
-        "ঘ) শিক্ষা ব্যবস্থা"
+        "ক) ৮,৮৪৮ মিটার",
+        "খ) ৮,৬১১ মিটার",
+        "গ) ৮,৬১১ মিটার",
+        "ঘ",
+        "৮,৬১১ মিটার"
       ],
-      "answer": "ক) ইরান ও গাজা সংকট",
-      "explanation": "ইসরায়েলের নতুন সরকার গাজা সংকট এবং ইরান সংক্রান্ত গুরুত্বপূর্ণ বিষয়গুলো মোকাবিলায় নিয়োজিত রয়েছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crkgv40q0k3yo?at_medium=RSS&at_campaign=rss"
+      "answer": "গ) ৮,৬১১ মিটার",
+      "explanation": "K2 হলো বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ যার উচ্চতা প্রায় ৮,৬১১ মিটার।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 20,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "গঙ্গা পানি বণ্টন সংক্রান্ত বিবাদের মূল কেন্দ্রবিন্দু কোনটি?",
+      "question": "বিদ্যুৎ বিভ্রাট নিরসনে কোনটি অত্যন্ত জরুরি পদক্ষেপ হিসেবে বিবেচিত হচ্ছে?",
       "options": [
-        "ক) পদ্মা নদী",
-        "খ) ফারাক্কা ব্যারাজ",
-        "গ) মেঘনা নদী",
-        "ঘ) যমুনা নদী"
+        "ক) নতুন বিদ্যুৎ কেন্দ্র নির্মাণ",
+        "খ) শিডিউল অনুযায়ী লোডশেডিং",
+        "গ) আমদানি বাড়ানো",
+        "ঘ) জ্বালানি বহুমুখীকরণ"
       ],
-      "answer": "খ) ফারাক্কা ব্যারাজ",
-      "explanation": "ফারাক্কা ব্যারাজ নির্মাণের ফলে গঙ্গা ও পদ্মা নদীর পানি প্রবাহের পরিবর্তন ঘটে, যা দুই দেশের মধ্যে বিতর্কের কেন্দ্রবিন্দু।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cw7v2y107pqro?at_medium=RSS&at_campaign=rss"
+      "answer": "খ) শিডিউল অনুযায়ী লোডশেডিং",
+      "explanation": "বিদ্যুৎ বিভাগ পরিস্থিতি নিয়ন্ত্রণে শিডিউল অনুযায়ী বিদ্যুৎ বিভ্রাট বা লোডশেডিং করার চেষ্টা করছে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
     }
   ],
   "vocabulary": [
@@ -307,13 +308,7 @@
       "word": "Genocide",
       "bangla": "গণহত্যা",
       "pronunciation": "জেনোসাইড",
-      "example": "The court is hearing the Rohingya genocide case."
-    },
-    {
-      "word": "Summit",
-      "bangla": "শৃঙ্গ/শীর্ষ সম্মেলন",
-      "pronunciation": "সামিট",
-      "example": "Wasfia conquered the K2 summit."
+      "example": "The World Court is hearing the Rohingya genocide case."
     },
     {
       "word": "Objection",
@@ -322,46 +317,52 @@
       "example": "The court rejected Myanmar's objection."
     },
     {
+      "word": "Conquer",
+      "bangla": "জয় করা",
+      "pronunciation": "কনকার",
+      "example": "She was the first to conquer K2."
+    },
+    {
       "word": "Treaty",
       "bangla": "চুক্তি",
       "pronunciation": "ট্রিটি",
-      "example": "The Ganges water sharing treaty is vital."
+      "example": "The Ganga water sharing treaty is being discussed."
     },
     {
-      "word": "Barrage",
-      "bangla": "ব্যারেজ/বাঁধ",
-      "pronunciation": "ব্যারেজ",
-      "example": "The Farakka barrage affects river flow."
+      "word": "Unidentified",
+      "bangla": "অজ্ঞাত",
+      "pronunciation": "আনআইডেন্টিফাইড",
+      "example": "An unidentified flying object was detected."
+    },
+    {
+      "word": "Diplomacy",
+      "bangla": "কূটনীতি",
+      "pronunciation": " डिप्लोম্যাসি",
+      "example": "Diplomatic strategies are needed to release the hostages."
+    },
+    {
+      "word": "Explosion",
+      "bangla": "বিস্ফোরণ",
+      "pronunciation": "এক্সপ্লোশন",
+      "example": "A massive explosion occurred in the factory."
+    },
+    {
+      "word": "Identify",
+      "bangla": "শনাক্ত করা",
+      "pronunciation": "আইডেন্টিফাই",
+      "example": "The administration identified the molesters."
+    },
+    {
+      "word": "Summit",
+      "bangla": "শীর্ষ সম্মেলন/চূড়া",
+      "pronunciation": "সামিট",
+      "example": "She reached the summit of K2."
     },
     {
       "word": "Assess",
-      "bangla": "মূল্যায়ন করা",
+      "bangla": "মূল্যায়ন করা",
       "pronunciation": "অ্যাসেস",
       "example": "The minister needs time to assess the situation."
-    },
-    {
-      "word": "Unprecedented",
-      "bangla": "নজিরবিহীন",
-      "pronunciation": "আনপ্রেসিডেন্টেড",
-      "example": "The club faces an unprecedented penalty."
-    },
-    {
-      "word": "Deduction",
-      "bangla": "কর্তন/বিয়োগ",
-      "pronunciation": "ডিডাকশন",
-      "example": "The points deduction is a heavy blow."
-    },
-    {
-      "word": "Minister",
-      "bangla": "মন্ত্রী",
-      "pronunciation": "মিনিস্টার",
-      "example": "The State Minister visited the site."
-    },
-    {
-      "word": "Dispute",
-      "bangla": "বিরোধ/বিতর্ক",
-      "pronunciation": "ডিসপুট",
-      "example": "There is a long-standing water dispute."
     }
   ]
 }
