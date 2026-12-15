@@ -1,305 +1,305 @@
 {
-  "date": "14 December 2026",
+  "date": "16 December 2026",
   "questions": [
     {
       "id": 1,
-      "category": "অর্থনীতি",
-      "question": "রেলের সক্ষমতা বৃদ্ধির লক্ষ্যে সরকার কতটি নতুন কোচ কেনার সিদ্ধান্ত নিয়েছে?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "আজ ১৬ ডিসেম্বর, বাংলাদেশ কততম বিজয় দিবস উদযাপন করছে?",
       "options": [
-        "ক) ১৫০টি",
-        "খ) ২০০টি",
-        "গ) ২৫০টি",
-        "ঘ) ৩০০টি"
+        "ক) ৫৩তম",
+        "খ) ৫৪তম",
+        "গ) ৫৫তম",
+        "ঘ) ৫৬তম"
       ],
-      "answer": "খ) ২০০টি",
-      "explanation": "রেলের জন্য সরকার ২০০টি নতুন কোচ কেনার সিদ্ধান্ত নিয়েছে। এটি দেশের রেল যোগাযোগ ব্যবস্থার উন্নয়ন ও সক্ষমতা বাড়াতে গুরুত্বপূর্ণ পদক্ষেপ।",
+      "answer": "গ) ৫৫তম",
+      "explanation": "১৯৭১ সালের ১৬ ডিসেম্বর বাংলাদেশ মহান মুক্তিযুদ্ধের মাধ্যমে স্বাধীনতা লাভ করে। ২০২৬ সালে বাংলাদেশ এর ৫৫তম বিজয় দিবস উদযাপন করছে।",
       "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/business/economics/rsfyfgmwwc"
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/3adwyvtil5"
     },
     {
       "id": 2,
-      "category": "অর্থনীতি",
-      "question": "রেলে নতুন ২০০টি কোচ কেনার জন্য সরকারের কত টাকা ব্যয়ের পরিকল্পনা রয়েছে?",
+      "category": "খেলাধুলা",
+      "question": "সম্প্রতি কে-টু (K2) পর্বতশৃঙ্গ জয়ী প্রথম বাংলাদেশি কে?",
       "options": [
-        "ক) ২০০০ কোটি টাকা",
-        "খ) ২৫০০ কোটি টাকা",
-        "গ) ৩৬০০ কোটি টাকা",
-        "ঘ) ৪০০০ কোটি টাকা"
+        "ক) নিশাত আমিন",
+        "খ) ওয়াসফিয়া নাজরীন",
+        "গ) এনিসা রহমান",
+        "ঘ) সামিয়া আহমেদ"
       ],
-      "answer": "গ) ৩৬০০ কোটি টাকা",
-      "explanation": "রেলের জন্য ২০০টি কোচ কিনতে সরকারের ৩৬০০ কোটি টাকা খরচ হবে। দেশের অবকাঠামো উন্নয়নে রেলওয়ে খাতে বড় বিনিয়োগ করা হচ্ছে।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/business/economics/rsfyfgmwwc"
+      "answer": "খ) ওয়াসফিয়া নাজরীন",
+      "explanation": "ওয়াসফিয়া নাজরীন পাকিস্তানের কে-টু পর্বতশৃঙ্গ জয়ী হওয়ার মাধ্যমে বাংলাদেশের ইতিহাসে প্রথম এ রেকর্ড গড়েছেন।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 3,
-      "category": "খেলাধুলা",
-      "question": "সম্প্রতি বিশ্বের দ্বিতীয় সর্বোচ্চ শৃঙ্গ কে-২ (K2) জয় করা প্রথম বাংলাদেশি কে?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন আন্তর্জাতিক আদালতে চলমান?",
       "options": [
-        "ক) বাশফুল রমিজ",
-        "খ) ওয়াসফিয়া নাজরীন",
-        "গ) মুহাম্মদ এসলাম",
-        "ঘ) নুসরাত জাহান"
+        "ক) আইসিজে (ICJ)",
+        "খ) আইসিসি (ICC)",
+        "গ) ইউনেস্কো (UNESCO)",
+        "ঘ) জাতিসংঘ নিরাপত্তা পরিষদ"
       ],
-      "answer": "খ) ওয়াসফিয়া নাজরীন",
-      "explanation": "ওয়াসফিয়া নাজরীন কে-২ পর্বত জয় করা প্রথম বাংলাদেশি। কে-২ পর্বতটি বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ হিসেবে পরিচিত।",
+      "answer": "ক) আইসিজে (ICJ)",
+      "explanation": "রোহিঙ্গা ইস্যুতে মিয়ানমারের বিরুদ্ধে চলমান মামলাটি আন্তর্জাতিক বিচার আদালতে (International Court of Justice) বিবেচিত হচ্ছে।",
       "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 4,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "কে-২ (K2) পর্বতশৃঙ্গটি কোন দেশে অবস্থিত?",
+      "category": "পরিবেশ",
+      "question": "দুর্যোগ ব্যবস্থাপনা ও জলবায়ু অভিযোজনে বাংলাদেশের অভিজ্ঞতা ও সামুদ্রিক পরিবেশ সংরক্ষণে কোন দেশের দক্ষতা কাজে লাগানোর আহ্বান জানিয়েছেন রাষ্ট্রপতি?",
       "options": [
-        "ক) নেপাল",
-        "খ) চীন",
-        "গ) পাকিস্তান",
-        "ঘ) ভারত"
+        "ক) শ্রীলঙ্কা",
+        "খ) মালদ্বীপ",
+        "গ) ইন্দোনেশিয়া",
+        "ঘ) থাইল্যান্ড"
       ],
-      "answer": "গ) পাকিস্তান",
-      "explanation": "কে-২ পর্বতটি পাকিস্তানের কারাকোরাম পর্বতমালায় অবস্থিত। এটি মাউন্ট এভারেস্টের পর বিশ্বের দ্বিতীয় সর্বোচ্চ শৃঙ্গ।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
+      "answer": "খ) মালদ্বীপ",
+      "explanation": "বাংলাদেশ ও মালদ্বীপের মধ্যে যৌথ গবেষণা ও সহযোগিতা বৃদ্ধির লক্ষ্যে রাষ্ট্রপতি এই আহ্বান জানিয়েছেন।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/i3gpx4kx2i"
     },
     {
       "id": 5,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন আন্তর্জাতিক আদালতে চলমান রয়েছে?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "কেএনএফ (KNF) এর পূর্ণরূপ কী?",
       "options": [
-        "ক) আইসিসি (ICC)",
-        "খ) আন্তর্জাতিক বিচার আদালত (ICJ)",
-        "গ) জাতিসংঘ নিরাপত্তা পরিষদ",
-        "ঘ) ইউরোপীয় আদালত"
+        "ক) Kuki-Chin National Front",
+        "খ) Karuna-Chin National Front",
+        "গ) Kuki-Chittagong National Front",
+        "ঘ) Kuki-Chin National Federation"
       ],
-      "answer": "খ) আন্তর্জাতিক বিচার আদালত (ICJ)",
-      "explanation": "রোহিঙ্গা গণহত্যা বিষয়ক মামলাটি আন্তর্জাতিক বিচার আদালতে (ICJ) চলমান রয়েছে। ICJ জাতিসংঘের প্রধান বিচার বিভাগীয় সংস্থা।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
+      "answer": "ক) Kuki-Chin National Front",
+      "explanation": "কেএনএফ হলো পার্বত্য চট্টগ্রামের একটি সশস্ত্র গোষ্ঠী যার পূর্ণরূপ কুকি-চিন ন্যাশনাল ফ্রন্ট।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.co.uk/bengali/live/c6x29wldx19pt?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 6,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা গণহত্যা মামলার প্রেক্ষিতে মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে কোনটি?",
-      "options": [
-        "ক) জাতিসংঘ",
-        "খ) বিশ্ব আদালত",
-        "গ) আইসিসি",
-        "ঘ 않습니다"
-      ],
-      "answer": "খ) বিশ্ব আদালত",
-      "explanation": "রোহিঙ্গা গণহত্যা মামলায় মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে বিশ্ব আদালত (ICJ)। এর ফলে মামলাটি পূর্ণাঙ্গভাবে শুনানির সুযোগ পেল।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
-    },
-    {
-      "id": 7,
       "category": "বাংলাদেশ বিষয়াবলি",
       "question": "বর্তমানে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী হিসেবে কে দায়িত্ব পালন করছেন?",
       "options": [
-        "ক) ওনারুল ইসলাম",
+        "ক) আসিফ নজরুল",
         "খ) নাসরুল হামিদ",
-        "গ) তৌহিদ মৃধা",
-        "ঘ) আকতার হোসেন"
+        "গ) তৌহিদিপ্পান",
+        "ঘ) ড. আকতার হোসেন"
       ],
       "answer": "খ) নাসরুল হামিদ",
-      "explanation": "নাসরুল হামিদ বর্তমানে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী। বিদ্যুৎ সংকট ও লোডশেডিং নিয়ন্ত্রণে মন্ত্রণালয় কাজ করে যাচ্ছে।",
+      "explanation": "নাসরুল হামিদ বর্তমানে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী হিসেবে দায়িত্ব পালন করছেন।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
     },
     {
-      "id": 8,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "সম্প্রতি সঞ্চয়পত্রের গ্রাহকদের সুবিধার্থে কোন সিস্টেমের আপগ্রেডেশন কার্যক্রম সফলভাবে সম্পন্ন হয়েছে?",
+      "id": 7,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "কে-টু (K2) বিশ্বের কততম উচ্চতম পর্বতশৃঙ্গ?",
       "options": [
-        "ক) মোবাইল ব্যাংকিং সিস্টেম",
-        "খ) অনলাইন ম্যানেজমেন্ট সিস্টেম",
-        "গ) ই-ট্রেজারি সিস্টেম",
-        "ঘ) ডিজিটাল সেভিংস পোর্টাল"
+        "ক) প্রথম",
+        "খ) দ্বিতীয়",
+        "গ) তৃতীয়",
+        "ঘ) চতুর্থ"
       ],
-      "answer": "খ) অনলাইন ম্যানেজমেন্ট সিস্টেম",
-      "explanation": "জাতীয় সঞ্চয় অধিদপ্তরের অনলাইন ম্যানেজমেন্ট সিস্টেমের আপগ্রেডেশন সম্পন্ন হয়েছে। এর মাধ্যমে সঞ্চয়পত্রের গ্রাহকরা অনলাইন সুবিধা পাবেন।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.co.uk/bengali/live/cw24ej6l6109t?at_medium=RSS&at_campaign=rss"
+      "answer": "খ) দ্বিতীয়",
+      "explanation": "কে-টু বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ, যা পাকিস্তানের কারাকোরাম পর্বতমালায় অবস্থিত।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
+    },
+    {
+      "id": 8,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "সম্প্রতি কোন সংস্থার মাধ্যমে বেনজীরের পরিবারের ৮৬ কোটি টাকার অবৈধ সম্পদের অভিযোগপত্র প্রদান করা হচ্ছে?",
+      "options": [
+        "ক) দুর্নীতি দমন কমিশন (দুদক)",
+        "খ) সিআইডি (CID)",
+        "গ) র‍্যাব (RAB)",
+        "ঘ) এনবিআর (NBR)"
+      ],
+      "answer": "ক) দুর্নীতি দমন কমিশন (দুদক)",
+      "explanation": "দুদক জানিয়েছে বেনজীরের স্ত্রী ও দুই মেয়ের নামে মোট ৮৬ কোটি টাকার বেশি জ্ঞাত আয়বহির্ভূত সম্পদ পাওয়া গেছে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/k9mbygtxfg"
     },
     {
       "id": 9,
-      "category": "অর্থনীতি",
-      "question": "বাংলাদেশে সঞ্চয়পত্রের কার্যক্রম ও ব্যবস্থাপনা কোন অধিদপ্তরের অধীনে পরিচালিত হয়?",
-      "options": [
-        "ক) বাংলাদেশ ব্যাংক",
-        "খ) জাতীয় সঞ্চয় অধিদপ্তর",
-        "গ) অর্থ মন্ত্রণালয়",
-        "ঘচ এনবিআর"
-      ],
-      "answer": "খ) জাতীয় সঞ্চয় অধিদপ্তর",
-      "explanation": "সঞ্চয়পত্র ব্যবস্থাপনা জাতীয় সঞ্চয় অধিদপ্তর দ্বারা পরিচালিত হয়। এটি অর্থ মন্ত্রণালয়ের অধীনে একটি সংস্থা।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.co.uk/bengali/live/cw24ej6l6109t?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": 10,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "ভূমিকম্পের প্রবণতা বা পরিসংখ্যান বিশ্লেষণের জন্য কোন বিষয়ের ওপর গুরুত্ব দেওয়া হয়?",
-      "options": [
-        "ক) বায়ুমণ্ডলীয় চাপ",
-        "খ) ১০ বছরের পরিসংখ্যান",
-        "গ) জোয়ার-ভাটা",
-        "ঘটি সমুদ্রের গভীরতা"
-      ],
-      "answer": "খ) ১০ বছরের পরিসংখ্যান",
-      "explanation": "বিশ্বজুড়ে ভূমিকম্পের হার বেড়েছে কি না তা যাচাইয়ে ১০ বছরের পরিসংখ্যান বিশ্লেষণ করা হচ্ছে। ভূ-তাত্ত্বিক পরিবর্তনের ধারা বুঝতে এটি প্রয়োজন।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/video/international/acexetx1px"
-    },
-    {
-      "id": 11,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "সম্প্রতি কয়লা খনিতে বিস্ফোরণের ঘটনায় কোন রাজ্যের আসানসোলে দুর্ঘটনা ঘটেছে?",
+      "question": "সম্প্রতি ভারতের কোন রাজ্যে একটি কয়লা খনিতে বিস্ফোরণ ঘটেছে?",
       "options": [
         "ক) ওড়িশা",
         "খ) ঝাড়খণ্ড",
         "গ) পশ্চিমবঙ্গ",
-        "ঘ) আসাম"
+        "ঘ) ছত্তিশগড়"
       ],
       "answer": "গ) পশ্চিমবঙ্গ",
-      "explanation": "পশ্চিমবঙ্গের আসানসোলের কাছে একটি ভূগর্ভস্থ কয়লা খনিতে বিস্ফোরণ ঘটেছে। কয়লা খনি দুর্ঘটনা শিল্প শ্রমিকদের জন্য বড় ঝুঁকি।",
+      "explanation": "পশ্চিমবঙ্গের চিনকুরির কয়লা খনিতে বিস্ফোরণ ঘটেছে যেখানে অনেক শ্রমিক আটকে আছেন।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cmrrg4qg7lvzo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c8n50vw25761o"
+    },
+    {
+      "id": 10,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "আন্তর্জাতিক রেডক্রসকে কোন ধরনের বিষয়ে মধ্যস্থতাকারী হিসেবে দাবি করেছে কেএনএফ?",
+      "options": [
+        "ক) সীমান্ত চুক্তি",
+        "খ) জিম্মি মুক্তি ও আলোচনা",
+        "গ) রাজনৈতিক সংস্কার",
+        "ঘ) অর্থনৈতিক সহযোগিতা"
+      ],
+      "answer": "খ) জিম্মি মুক্তি ও আলোচনা",
+      "explanation": "সরকারের সাথে আলোচনার মাধ্যমে জিম্মিদের মুক্তির বিষয়ে মধ্যস্থতাকারী হিসেবে রেডক্রসকে চাইছে কেএনএফ।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/ckx28q4dzn1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 11,
+      "category": "অর্থনীতি",
+      "question": "বিখ্যাত মার্কিন বিনিয়োগকারী ও ধনকুবের ওয়ারেন বাফেট কোন দেশের নাগরিক?",
+      "options": [
+        "ক) যুক্তরাজ্য",
+        "খ) চীন",
+        "গ) যুক্তরাষ্ট্র",
+        "ঘ) কানাডা"
+      ],
+      "answer": "গ) যুক্তরাষ্ট্র",
+      "explanation": "ওয়ারেন বাফেট মার্কিন যুক্তরাষ্ট্রের একজন বিশ্বখ্যাত বিনিয়োগকারী ও জনহিতকারী।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cvkg5wgkp8j3o"
     },
     {
       "id": 12,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "ময়মনসিংহের কোন আদালতে বিচারকের মোবাইল নম্বর চাওয়া নিয়ে বিতর্ক তৈরি হয়েছে?",
+      "question": "দুর্নীতি দমন কমিশন (ACC) এর পূর্ণরূপ কী?",
       "options": [
-        "ক) ঈশ্বরগঞ্জ চৌকি আদালত",
-        "খ) মুক্তাগাছা আদালত",
-        "গ) গৌশালবাजार আদালত",
-        "ঘটি ত্রিশাল আদালত"
+        "ক) Anti-Corruption Commission",
+        "খ) Agency for Corruption Control",
+        "গ) Anti-Crime Commission",
+        "ঘ) Association of Corruption Commission"
       ],
-      "answer": "ক) ঈশ্বরগঞ্জ চৌকি আদালত",
-      "explanation": "ঘটনাটি ময়মনসিংহের ঈশ্বরগঞ্জ চৌকি আদালতে ঘটেছে। বিচার বিভাগীয় কার্যক্রমে স্বচ্ছতা ও গোপনীয়তা অত্যন্ত গুরুত্বপূর্ণ।",
+      "answer": "ক) Anti-Corruption Commission",
+      "explanation": "দুদক হলো বাংলাদেশে দুর্নীতি প্রতিরোধকারী একটি স্বাধীন সংস্থা।",
       "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/bangladesh/district/h7zgvh7jgr"
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/k9mbygtxfg"
     },
     {
       "id": 13,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "আন্তর্জাতিক বিচার আদালত (ICJ) এর সদর দপ্তর কোথায় অবস্থিত?",
+      "question": "ICJ বা আন্তর্জাতিক বিচার আদালতের সদর দপ্তর কোথায় অবস্থিত?",
       "options": [
-        "ক) নিউইয়র্ক",
+        "ক) নিউ ইয়র্ক",
         "খ) জেনেভা",
         "গ) দ্য হেগ",
         "ঘ) প্যারিস"
       ],
       "answer": "গ) দ্য হেগ",
-      "explanation": "ICJ বা বিশ্ব আদালতের সদর দপ্তর নেদারল্যান্ডসের দ্য হেগে অবস্থিত। এটি জাতিসংঘের প্রধান বিচার বিভাগীয় সংস্থা।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "explanation": "ICJ হলো জাতিসংঘের প্রধান বিচার বিভাগীয় সংস্থা, যার সদর দপ্তর নেদারল্যান্ডসের দ্য হেগে অবস্থিত।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 14,
-      "category": "সংবিধান ও রাজনীতি",
-      "question": "বাংলাদেশের সংবিধান অনুযায়ী মৌলিক অধিকারের সংখ্যা কয়টি?",
+      "category": "পরিবেশ",
+      "question": "সামুদ্রিক পরিবেশ সংরক্ষণ ও জলবায়ু পরিবর্তনের ঝুঁকি মোকাবিলায় কোন অঞ্চলটি অত্যন্ত সংবেদনশীল?",
       "options": [
-        "ক) ১৫টি",
-        "খ) ১৭টি",
-        "গ) ১৮টি",
-        "ঘ) ২০টি"
+        "ক) মরুভূমি অঞ্চল",
+        "খ) দ্বীপরাষ্ট্রসমূহ",
+        "গ) পার্বত্য অঞ্চল",
+        "ঘ) তৃণভূমি"
       ],
-      "answer": "গ) ১৮টি",
-      "explanation": "বাংলাদেশের সংবিধানের ২৬ থেকে ৪৭ অনুচ্ছেদে নাগরিকদের ১৮টি মৌলিক অধিকার নিশ্চিত করা হয়েছে। মৌলিক অধিকার রক্ষায় আদালত কার্যকর ভূমিকা রাখে।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "খ) দ্বীপরাষ্ট্রসমূহ",
+      "explanation": "মালদ্বীপের মতো দ্বীপরাষ্ট্রসমূহ জলবায়ু পরিবর্তন ও সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধির কারণে অত্যন্ত ঝুঁকিতে রয়েছে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/i3gpx4kx2i"
     },
     {
       "id": 15,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "ভূমিকম্পের তীব্রতা মাপার জন্য কোন যন্ত্রটি ব্যবহৃত হয়?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "কে-টু (K2) পর্বতশৃঙ্গটি কোন পর্বতমালায় অবস্থিত?",
       "options": [
-        "ক) ব্যারোমিটার",
-        "খ) সিসমোগ্রাফ",
-        "গ) থার্মোমিটার",
-        "ঘ) হাইগ্রোমিটার"
+        "ক) হিমালয়",
+        "খ) আল্পস",
+        "গ) কারাকোরাম",
+        "ঘ) আন্দিজ"
       ],
-      "answer": "খ) সিসমোগ্রাফ",
-      "explanation": "সিসমোগ্রাফ যন্ত্রের মাধ্যমে ভূমিকম্পের তরঙ্গ শনাক্ত ও পরিমাপ করা হয়। ভূমিকম্পের তীব্রতা রিখটার স্কেলে প্রকাশ করা হয়।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "গ) কারাকোরাম",
+      "explanation": "কে-টু কারাকোরাম পর্বতমালায় অবস্থিত এবং এটি বিশ্বের দ্বিতীয় সর্বোচ্চ শৃঙ্গ।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 16,
-      "category": "অর্থনীতি",
-      "question": "বাংলাদেশের অর্থনীতির প্রধান রপ্তানি খাত কোনটি?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "মুক্তিযুদ্ধ বিজয় দিবস প্রতি বছর কোন তারিখে পালিত হয়?",
       "options": [
-        "ক) পাট শিল্প",
-        "খ) চামড়া শিল্প",
-        "গ) তৈরি পোশাক শিল্প",
-        "ঘ: হিমায়িত খাদ্য"
+        "ক) ২১ ফেব্রুয়ারি",
+        "খ) ২৬ মার্চ",
+        "গ) ১০ এপ্রিল",
+        "ঘ) ১৬ ডিসেম্বর"
       ],
-      "answer": "গ) তৈরি পোশাক শিল্প",
-      "explanation": "তৈরি পোশাক শিল্প (RMG) বাংলাদেশের অর্থনীতির প্রধান চালিকাশক্তি। এটি দেশের বৈদেশিক মুদ্রার সিংহভাগ অর্জন করে।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "ঘ) ১৬ ডিসেম্বর",
+      "explanation": "১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানি বাহিনীর আত্মসমর্পণের মাধ্যমে বাংলাদেশ বিজয় লাভ করে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/3adwyvtil5"
     },
     {
       "id": 17,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বিশ্বের সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্ট কোন পর্বতমালায় অবস্থিত?",
+      "question": "রোহিঙ্গা ইস্যুতে মিয়ানমারের বিরুদ্ধে দায়ের করা মামলাটি কোন ধরনের অপরাধের ওপর ভিত্তি করে?",
       "options": [
-        "ক) কারাকোরাম",
-        "খ) হিমালয়",
-        "গ) আন্দিজ",
-        "ঘ: আল্পস"
+        "ক) মানব পাচার",
+        "খ) গণহত্যা (Genocide)",
+        "গ) ম্যারাথন হামলা",
+        "ঘ) রাজনৈতিক অস্থিরতা"
       ],
-      "answer": "খ) হিমালয়",
-      "explanation": "মাউন্ট এভারেস্ট হিমালয় পর্বতমালায় অবস্থিত। এটি বিশ্বের সর্বোচ্চ শৃঙ্গ, যেখানে কে-২ দ্বিতীয় অবস্থানে রয়েছে।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "খ) গণহত্যা (Genocide)",
+      "explanation": "রোহিঙ্গা জনগোষ্ঠীর ওপর মিয়ানমার সরকারের চালানো নৃশংসতাকে গণহত্যা হিসেবে আইসিজে-তে চ্যালেঞ্জ করা হয়েছে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 18,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বিদ্যুৎ ও জ্বালানি খাতে খনিজ সম্পদের গুরুত্ব কোনটির সাথে সম্পৃক্ত?",
+      "category": "অর্থনীতি",
+      "question": "ওয়ারেন বাফেট তার সম্পত্তির একটি বড় অংশ কী কাজে ব্যবহার করার জন্য পরিচিত?",
       "options": [
-        "ক) প্রাকৃতিক গ্যাস",
-        "খ) কয়লা",
-        "গ) পেট্রোলিয়াম",
-        "ঘ: ইউরেনিয়াম"
+        "ক) যুদ্ধ সরঞ্জাম ক্রয়",
+        "খ) দাতব্য কাজ (Philanthropy)",
+        "গ) রাজনৈতিক প্রচার",
+        "ঘ) শিল্পায়ন"
       ],
-      "answer": "ক) প্রাকৃতিক গ্যাস",
-      "explanation": "বাংলাদেশের বিদ্যুৎ ও জ্বালানি খাতের প্রধান উৎস হলো প্রাকৃতিক গ্যাস। এটি দেশের শিল্পায়ন ও বিদ্যুৎ উৎপাদনে গুরুত্বপূর্ণ ভূমিকা রাখে।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "খ) দাতব্য কাজ (Philanthropy)",
+      "explanation": "ওয়ারেন বাফেট তার সম্পদের সিংহভাগ বিভিন্ন জনহিতকর ও দাতব্য কাজে দান করার জন্য বিখ্যাত।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cvkg5wgkp8j3o"
     },
     {
       "id": 19,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "গণহত্যা (Genocide) শব্দটি প্রথম কে ব্যবহার করেছিলেন?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "পার্বত্য চট্টগ্রামে কোন সশস্ত্র গোষ্ঠীটি বিজিবি সদস্যকে আহত করেছে?",
       "options": [
-        "ক) রাফাল গিমেনসেল",
-        "খ) ওয়ান উইয়ান",
-        "গ) আব্রাহাম লিংকন",
-        "ঘ: নেলসন ম্যান্ডেলা"
+        "ক) কেএনএফ (KNF)",
+        "খ) ইউসিএমএফ (UCMF)",
+        "গ) কেবিআর (KBR)",
+        "ঘ) এনসিএফ (NCF)"
       ],
-      "answer": "ক) রাফাল গিমেনসেল",
-      "explanation": "রাফাল গিমেনসেল প্রথম 'গণহত্যা' শব্দটি ব্যবহার করেছিলেন। আন্তর্জাতিক আইনে এটি একটি মারাত্মক অপরাধ।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "ক) কেএনএফ (KNF)",
+      "explanation": "রাঙ্গামাটির হাতিছড়া পাড়ায় বিজিবি ও কেএনএফ-এর মধ্যে গুলিবিনিময়ে একজন বিজিবি সদস্য আহত হয়েছেন।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.co.uk/bengali/live/c6x29wldx19pt?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 20,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "পরিবেশের ভারসাম্য রক্ষায় কার্বন নিঃসরণ কমানো কেন জরুরি?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "আন্তর্জাতিক রেডক্রস মূলত কোন ধরনের ক্ষেত্রে নিরপেক্ষ ভূমিকা পালন করে?",
       "options": [
-        "ক) ওজোন স্তর রক্ষায়",
-        "খ) বৈশ্বিক উষ্ণতা নিয়ন্ত্রণে",
-        "গ) সমুদ্রপৃষ্ঠের উচ্চতা কমাতে",
-        "ঘ: সবগুলো"
+        "ক) বাণিজ্যিক চুক্তি",
+        "খ) মানবিক সহায়তা ও মধ্যস্থতা",
+        "গ) সামরিক জোট গঠন",
+        "ঘ) মুদ্রার বিনিময়"
       ],
-      "answer": "ঘ: সবগুলো",
-      "explanation": "কার্বন নিঃসরণ কমানো বৈশ্বিক উষ্ণতা রোধ, ওজোন স্তর রক্ষা এবং সমুদ্রপৃষ্ঠের উচ্চতা নিয়ন্ত্রণে অত্যন্ত জরুরি।",
-      "source": "সাধারণ জ্ঞান",
-      "sourceUrl": ""
+      "answer": "খ) মানবিক সহায়তা ও মধ্যস্থতা",
+      "explanation": "রেডক্রস মূলত যুদ্ধ বা সংঘাতের সময় মানবিক সহায়তা প্রদান ও মধ্যস্থতাকারী হিসেবে কাজ করে।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/ckx28q4dzn1vo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "vocabulary": [
@@ -307,61 +307,61 @@
       "word": "Genocide",
       "bangla": "গণহত্যা",
       "pronunciation": "জেনোসাইড",
-      "example": "The World Court is hearing the Rohingya genocide case."
+      "example": "The World Court is hearing a case regarding the Rohingya genocide."
     },
     {
-      "word": "Conquer",
-      "bangla": "জয় করা",
-      "pronunciation": "কনকার",
-      "example": "She was the first Bangladeshi to conquer K2."
+      "word": "Adaptation",
+      "bangla": "অভিযোজন",
+      "pronunciation": "অ্যাডাপ্টেশন",
+      "example": "Climate adaptation is crucial for Maldives."
+    },
+    {
+      "word": "Conservation",
+      "bangla": "সংরক্ষণ",
+      "pronunciation": "কনজারভেশন",
+      "example": "Marine environment conservation is a priority."
+    },
+    {
+      "word": "Mediator",
+      "bangla": "মধ্যস্থতাকারী",
+      "pronunciation": "মিডিয়েটর",
+      "example": "The Red Cross acted as a mediator in the conflict."
     },
     {
       "word": "Objection",
       "bangla": "আপত্তি",
       "pronunciation": "অবজেকশন",
-      "example": "The court rejected Myanmar's objections."
-    },
-    {
-      "word": "Assess",
-      "bangla": "মূল্যায়ন করা",
-      "pronunciation": "অ্যাসেস",
-      "example": "The minister needs time to assess the situation."
-    },
-    {
-      "word": "Upgrade",
-      "bangla": "উন্নত করা",
-      "pronunciation": "আপগ্রেড",
-      "example": "The online system has been upgraded successfully."
-    },
-    {
-      "word": "Explosive",
-      "bangla": "বিস্ফোরক",
-      "pronunciation": "এক্সপ্লোসিভ",
-      "example": "An explosive object was found in the village."
+      "example": "The court rejected Myanmar's objection."
     },
     {
       "word": "Treacherous",
-      "bangla": "বিপজ্জনক",
+      "bangla": "বিপজ্জনক/অত্যন্ত দুর্গম",
       "pronunciation": "ট্রেচারাস",
-      "example": "The climbers faced treacherous conditions on K2."
+      "example": "Wasfia conquered the treacherous K2 mountain."
+    },
+    {
+      "word": "Philanthropy",
+      "bangla": "জনহিতকর কাজ/মানবতা",
+      "pronunciation": "ফিলানথ্রপি",
+      "example": "Warren Buffett is known for his philanthropy."
+    },
+    {
+      "word": "Illegal",
+      "bangla": "অবৈধ",
+      "pronunciation": "ইললিগাল",
+      "example": "The ACC found illegal assets worth 86 crore."
     },
     {
       "word": "Summit",
-      "bangla": "চূড়া/শীর্ষ",
+      "bangla": "চূড়া/শীর্ষ সম্মেলন",
       "pronunciation": "সামিট",
-      "example": "They reached the summit after ten hours."
+      "example": "She reached the summit of K2."
     },
     {
-      "word": "Jurisdiction",
-      "bangla": "এখতিয়ার/অধিক্ষেত্র",
-      "pronunciation": "জুরিসডিকশন",
-      "example": "The case falls under the court's jurisdiction."
-    },
-    {
-      "word": "Impose",
-      "bangla": "আরোপ করা",
-      "pronunciation": "ইমপোজ",
-      "example": "The government decided to impose new rules."
+      "word": "Assault",
+      "bangla": "আক্রমণ",
+      "pronunciation": "অ্যাসাল্ট",
+      "example": "The administration is investigating the assault on campus."
     }
   ]
 }
