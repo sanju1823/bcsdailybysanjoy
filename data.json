@@ -1,305 +1,305 @@
 {
-  "date": "19 December 2026",
+  "date": "27 December 2026",
   "questions": [
     {
       "id": 1,
       "category": "খেলাধুলা",
-      "question": "ওয়ানডে ক্রিকেটে ৪০০টি ছক্কা hitting-এর মাইলফলকের খুব কাছাকাছি থাকা ভারতীয় ক্রিকেটার কে?",
+      "question": "সম্প্রতি বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ K2 বিজয়ী প্রথম বাংলাদেশী হিসেবে কে পরিচিতি লাভ করেছেন?",
       "options": [
-        "ক) বিরাট কোহলি",
-        "খ) রোহিত শর্মা",
-        "গ) শুভমান গিল",
-        "ঘ) কেএল রাহুল"
+        "ক) নিশাত আমীন",
+        "খ) ওয়াসফিয়া নাজরিন",
+        "গ) মুসরাত জাহান",
+        "ঘ) তামান্না ইসলাম"
       ],
-      "answer": "খ) রোহিত শর্মা",
-      "explanation": "রোহিত শর্মা ওয়ানডে ক্রিকেটে ৪০০টি ছক্কা hitting-এর খুব কাছাকাছি পৌঁছেছেন। বিসিএস প্রস্তুতির জন্য খেলোয়াড়দের রেকর্ড জানা গুরুত্বপূর্ণ।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/sports/cricket/hzdli8fipu"
-    },
-    {
-      "id": 2,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "সোনারগাঁর ঐতিহাসিক পানাম নগরে মোট কয়টি বাড়ি রয়েছে?",
-      "options": [
-        "ক) ৫০টি",
-        "খ) ৫২টি",
-        "গ) ৫৫টি",
-        "ঘ) ৬০টি"
-      ],
-      "answer": "খ) ৫২টি",
-      "explanation": "সোনারগাঁর ঐতিহাসিক পানাম নগরে ৫২টি বাড়ি রয়েছে। পানাম নগর বাংলার প্রাচীন বাণিজ্য কেন্দ্র হিসেবে পরিচিত ছিল।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/education/examination/993gorcw9e"
-    },
-    {
-      "id": 3,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "সম্প্রতি কে (K2) পর্বত শৃঙ্গ জয় করা প্রথম বাংলাদেশি কে?",
-      "options": [
-        "ক) নিশাত মজুমদার",
-        "খ) ওয়াসফিয়া নাজরিন",
-        "গ) দেঙ্গো মফিজ",
-        "ঘ) রুবা তাসনিম"
-      ],
-      "answer": "খ) ওয়াসফিয়া নাজরিন",
-      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের K2 পর্বত শৃঙ্গ জয় করা প্রথম বাংলাদেশি। K2 বিশ্বের দ্বিতীয় উচ্চতম পর্বত শৃঙ্গ যা কারাকোরাম পর্বতমালায় অবস্থিত।",
+      "answer": "খ) ওয়াসফিয়া নাজরিন",
+      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের K2 পর্বত জয় করে ইতিহাস তৈরি করেছেন। BCS এর জন্য জানা প্রয়োজন K2 কে 'গডউইন-অস্টেন' নামেও ডাকা হয়।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
-      "id": 4,
+      "id": 2,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন আন্তর্জাতিক আদালতে বহাল রয়েছে?",
+      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন আন্তর্জাতিক আদালতে বিচারাধীন রয়েছে?",
       "options": [
-        "ক) আইসিসি (ICC)",
-        "খ) আন্তর্জাতিক আদালত (ICJ)",
+        "ক) আন্তর্জাতিক অপরাধ আদালত (ICC)",
+        "খ) আন্তর্জাতিক বিচার আদালত (ICJ)",
         "গ) জাতিসংঘ নিরাপত্তা পরিষদ",
-        "ঘ) ইউরোপীয় আদালত"
+        "ঘ) হেগ ট্রাইব্যুনাল"
       ],
-      "answer": "খ) আন্তর্জাতিক আদালত (ICJ)",
-      "explanation": "রোহিঙ্গা গণহত্যা মামলার ক্ষেত্রে বিশ্ব আদালত (World Court) মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে। ICJ হলো জাতিসংঘের প্রধান বিচার বিভাগীয় অঙ্গ।",
+      "answer": "খ) আন্তর্জাতিক বিচার আদালত (ICJ)",
+      "explanation": "রোহিঙ্গা গণহত্যা মামলাটি আন্তর্জাতিক বিচার আদালতে (ICJ) চলমান রয়েছে। ICJ হলো জাতিসংঘের প্রধান বিচার বিভাগীয় অঙ্গ।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
-      "id": 5,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী হিসেবে বর্তমানে কে দায়িত্ব পালন করছেন?",
-      "options": [
-        "ক) তৌহিদ মাহমুদ",
-        "খ) নাসরুল হামিদ",
-        "গ) ওবায়দুল কাদের",
-        "ঘ) আসিফ আহমেদ"
-      ],
-      "answer": "খ) নাসরুল হামিদ",
-      "explanation": "নাসরুল হামিদ বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী। বিসিএস পরীক্ষার জন্য মন্ত্রীদের নাম ও মন্ত্রণালয় জানা আবশ্যক।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
-    },
-    {
-      "id": 6,
+      "id": 3,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "জাতিসংঘের শান্তিরক্ষীরা সম্প্রতি কোন দেশে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ায় কাজ করছে?",
+      "question": "সম্প্রতি ইসরায়েলের হামলায় কোন সশস্ত্র গোষ্ঠীর শীর্ষ সামরিক কমান্ডার নিহত হয়েছেন?",
       "options": [
-        "ক) সিরিয়া",
-        "খ) লেবানন",
-        "গ) গাজা",
-        "ঘ) ইউক্রেন"
+        "ক) হামাস",
+        "খ) হুতি",
+        "গ) হেজবুল্লাহ",
+        "ঘ) ইসলামিক জিহাদ"
       ],
-      "answer": "খ) লেবানন",
-      "explanation": "লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে শান্তিরক্ষীরা সমন্বয় কাজ করছে। লেবাননে জাতিসংঘ শান্তিরক্ষী বাহিনী (UNIFIL) মোতায়েন রয়েছে।",
+      "answer": "গ) হেজবুল্লাহ",
+      "explanation": "ইসরায়েলি হামলায় হেজবুল্লাহর শীর্ষ সামরিক কমান্ডার নিহত হয়েছেন। হেজবুল্লাহ মূলত লেবানন ভিত্তিক একটি সংগঠন।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o"
     },
     {
-      "id": 7,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "ঢাকা বিশ্ববিদ্যালয়ের কোন প্রতিষ্ঠান উদ্যোক্তাদের জন্য বিশেষ প্রশিক্ষণ কোর্স শুরু করছে?",
-      "options": [
-        "ক) আইবিএ (IBA)",
-        "খ) সিএসডি (CSD)",
-        "গ) ডিবিএ (DBA)",
-        "ঘ) আইবিএস (IBS)"
-      ],
-      "answer": "ক) আইবিএ (IBA)",
-      "explanation": "ঢাকা বিশ্ববিদ্যালয়ের আইবিএ (Institute of Business Administration) উদ্যোক্তাদের দক্ষতা বৃদ্ধির জন্য প্রশিক্ষণ শুরু করছে।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/education/admission/yngjzjnw47"
-    },
-    {
-      "id": 8,
-      "category": "সংবিধান ও রাজনীতি",
-      "question": "বাংলাদেশে বাড়ি ভাড়া সংক্রান্ত বিষয়ে প্রচলিত আইন অনুযায়ী প্রতি বছর ভাড়া বাড়ানোর সুযোগ আছে কি?",
-      "options": [
-        "ক) হ্যাঁ",
-        "খ) না",
-        "গ) সরকার চাইলে",
-        "ঘ) মালিক চাইলে"
-      ],
-      "answer": "খ) না",
-      "explanation": "আইন অনুযায়ী প্রতিবছর বাড়ি ভাড়া বাড়ানোর সুযোগ নেই। ভাড়াটিয়াদের অধিকার রক্ষার জন্য নির্দিষ্ট আইনি কাঠামো রয়েছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cwe9kke2e2j9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": 9,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বত শৃঙ্গ K2 কোন পর্বতমালায় অবস্থিত?",
+      "id": 4,
+      "category": "বিজ্ঞান ও প্রযুক্তি",
+      "question": "K2 পর্বতশৃঙ্গটি কোন পর্বতমালা বা রেঞ্জে অবস্থিত?",
       "options": [
         "ক) হিমালয়",
         "খ) কারাকোরাম",
-        "গ) আন্দিজ",
+        "গ) হিন্দুকুশ",
         "ঘ) আল্পস"
       ],
       "answer": "খ) কারাকোরাম",
-      "explanation": "K2 পর্বতটি কারাকোরাম পর্বতমালায় অবস্থিত। হিমালয় হলো বিশ্বের বৃহত্তম পর্বতমালা।",
+      "explanation": "K2 কারাকোরাম পর্বতমালায় অবস্থিত। এটি বিশ্বের দ্বিতীয় উচ্চতম পর্বত।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
-      "id": 10,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বাংলাদেশের দীর্ঘমেয়াদী জলবায়ু পরিবর্তন মোকাবিলা পরিকল্পনা কোনটি?",
+      "id": 5,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "ট্রাম্পের নতুন রাজনৈতিক তৎপরতার কেন্দ্রবিন্দু হিসেবে বর্তমানে কোন দেশটি আলোচিত হচ্ছে?",
       "options": [
-        "ক) পদ্মা প্রকল্প",
-        "খ) ডেল্টা প্ল্যান ২১০০",
-        "গ) স্মার্ট বাংলাদেশ ২০৪১",
-        "ঘ) মেগা প্রজেক্ট ২০৩০"
+        "ক) ইরান",
+        "খ) কিউবা",
+        "গ) ভেনেজুয়েলা",
+        "ঘ) উত্তর কোরিয়া"
       ],
-      "answer": "খ) ডেল্টা প্ল্যান ২১০০",
-      "explanation": "ডেল্টা প্ল্যান ২১০০ হলো বাংলাদেশের জলবায়ু পরিবর্তন ও বদ্বীপ ব্যবস্থাপনা সংক্রান্ত দীর্ঘমেয়াদী পরিকল্পনা।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) কিউবা",
+      "explanation": "সংবাদ অনুযায়ী ট্রাম্পের নতুন যুদ্ধের দামামা কিউবাকে ঘিরে। আন্তর্জাতিক রাজনীতিতে কিউবা-যুক্তরাষ্ট্র সম্পর্ক অত্যন্ত সংবেদনশীল।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/opinion/column/4oj21yvr22"
+    },
+    {
+      "id": 6,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "পদ্মা সেতু থেকে ভাঙ্গা গোলচত্বর পর্যন্ত এক্সপ্রেসওয়েতে বর্তমানে টহল দিচ্ছে কোন বাহিনী?",
+      "options": [
+        "ক) বিজিবি",
+        "খ) পুলিশ",
+        "গ) সেনাবাহিনী",
+        "ঘ) র‍্যাব"
+      ],
+      "answer": "গ) সেনাবাহিনী",
+      "explanation": "পরিস্থিতি শান্ত রাখতে পদ্মা সেতু থেকে ভাঙ্গা পর্যন্ত এক্সপ্রেসওয়েতে সেনাবাহিনী টহল দিচ্ছে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/district/wqeotl6doe"
+    },
+    {
+      "id": 7,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "বিদ্যুৎ পরিস্থিতি মূল্যায়ন করার জন্য বিদ্যুৎ বিভাগ কত সময়ের সময় চেয়েছিল?",
+      "options": [
+        "ক) ৩ দিন",
+        "খ) ১ সপ্তাহ",
+        "গ) ২ সপ্তাহ",
+        "ঘ) ১ মাস"
+      ],
+      "answer": "খ) ১ সপ্তাহ",
+      "explanation": "বিদ্যুৎ পরিস্থিতি এবং লোডশেডিংয়ের সময়সূচী নির্ধারণ করতে বিদ্যুৎ প্রতিমন্ত্রী এক সপ্তাহ সময় চেয়েছেন।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
+    },
+    {
+      "id": 8,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "আন্তর্জাতিক বিচার আদালত (ICJ)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "ক) নিউইয়র্ক",
+        "খ) জেনেভা",
+        "গ) দ্য হেগ",
+        "ঘ) প্যারিস"
+      ],
+      "answer": "গ) দ্য হেগ",
+      "explanation": "রোহিঙ্গা মামলার প্রেক্ষিতে ICJ বা আন্তর্জাতিক বিচার আদালত আলোচনার কেন্দ্রবিন্দুতে। এর সদর দপ্তর নেদারল্যান্ডসের দ্য হেগে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
+    },
+    {
+      "id": 9,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "পদ্মা সেতুর এক্সপ্রেসওয়ে কোন জেলায় অবস্থিত?",
+      "options": [
+        "ক) ঢাকা",
+        "খ) ফরিদপুর",
+        "গ) গোপালগঞ্জ",
+        "ঘ) মাদারীপুর"
+      ],
+      "answer": "খ) ফরিদপুর",
+      "explanation": "ভাঙ্গা গোলচত্বর ফরিদপুর জেলায় অবস্থিত। পদ্মা সেতুর এক্সপ্রেসওয়ে এই এলাকাটি সংযুক্ত করে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/bangladesh/district/wqeotl6doe"
+    },
+    {
+      "id": 10,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "সম্প্রতি কোন দেশটির বিরুদ্ধে রোহিঙ্গা জনগোষ্ঠীর ওপর গণহত্যার অভিযোগে মামলাটি অগ্রসর হচ্ছে?",
+      "options": [
+        "ক) ভারত",
+        "খ) থাইল্যান্ড",
+        "গ) মিয়ানমার",
+        "ঘ) শ্রীলঙ্কা"
+      ],
+      "answer": "গ) মিয়ানমার",
+      "explanation": "রোহিঙ্গা জনগোষ্ঠীর ওপর নির্যাতনের বিরুদ্ধে মিয়ানমারের বিরুদ্ধে মামলাটি আন্তর্জাতিক আদালতে অগ্রসর হচ্ছে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 11,
       "category": "সংবিধান ও রাজনীতি",
-      "question": "বাংলাদেশের সংবিধান অনুযায়ী মৌলিক অধিকারের কথা কোন অংশে বর্ণিত হয়েছে?",
+      "question": "তারেক রহমানের দিল্লি সফর কোন দেশের সাথে সম্পর্কের প্রেক্ষাপটে আলোচিত হচ্ছে?",
       "options": [
-        "ক) প্রথম ভাগে",
-        "খ) দ্বিতীয় ভাগে",
-        "গ) তৃতীয় ভাগে",
-        "ঘ' চতুর্থ ভাগে"
+        "ক) পাকিস্তান",
+        "খ) ভারত",
+        "গ) আফগানিস্তান",
+        "ঘ) নেপাল"
       ],
-      "answer": "গ) তৃতীয় ভাগে",
-      "explanation": "বাংলাদেশের সংবিধানের তৃতীয় ভাগে মৌলিক অধিকারসমূহ বর্ণিত হয়েছে। এটি বিসিএস পরীক্ষার অত্যন্ত গুরুত্বপূর্ণ টপিক।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) ভারত",
+      "explanation": "তারেক রহমানের দিল্লি সফর এবং বাংলাদেশের অভ্যন্তরীণ রাজনীতির প্রভাব ভারতের সাথে সম্পর্কের ক্ষেত্রে গুরুত্বপূর্ণ।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cw1lln000m6no"
     },
     {
       "id": 12,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "সार्क (SAARC) এর সদর দপ্তর কোথায় অবস্থিত?",
+      "category": "বিজ্ঞান ও প্রযুক্তি",
+      "question": "K2 পর্বতের উচ্চতা কত?",
       "options": [
-        "ক) ঢাকা",
-        "খ)new Delhi",
-        "গ) কাঠমান্ডু",
-        "ঘ) কলম্বো"
+        "ক) ৮৮৪৮ মিটার",
+        "খ) ৮৬১১ মিটার",
+        "গ) ৮৫৮৬ মিটার",
+        "ঘ) ৮৪৮৫ মিটার"
       ],
-      "answer": "গ) কাঠমান্ডু",
-      "explanation": "দক্ষিণ এশীয় আঞ্চলিক সহযোগিতা সংস্থা (SAARC) এর সচিবালয় নেপালের কাঠমান্ডুতে অবস্থিত।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) ৮৬১১ মিটার",
+      "explanation": "K2 এর উচ্চতা প্রায় ৮৬১১ মিটার। এটি মাউন্ট এভারেস্টের পরে বিশ্বের দ্বিতীয় সর্বোচ্চ চূড়া।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 13,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি?",
+      "question": "বিদ্যুৎ ও জ্বালানি সম্পদ মন্ত্রণালয়ের বর্তমান প্রতিমন্ত্রী কে?",
       "options": [
-        "ক) সন্দ্বীপ",
-        "খ) সেন্ট মার্টিন",
-        "গ) হাতিয়া",
-        "ঘ) মহেশখালী"
+        "ক) আসিফ নজরুল",
+        "খ) নাসরুল হামিদ",
+        "গ) সালমান রহমান",
+        "ঘ) তৌহিদபுரம் চৌধুরী"
       ],
-      "answer": "খ) সেন্ট মার্টিন",
-      "explanation": "সেন্ট মার্টিন হলো বাংলাদেশের একমাত্র প্রবাল দ্বীপ। এটি কক্সবাজার জেলায় অবস্থিত।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) নাসরুল হামিদ",
+      "explanation": "বিদ্যুৎ ও জ্বালানি সম্পদ মন্ত্রণালয়ের প্রতিমন্ত্রী নাসরুল হামিদ বিদ্যুৎ পরিস্থিতি পর্যালোচনার কথা জানিয়েছেন।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
     },
     {
       "id": 14,
-      "category": "অর্থনীতি",
-      "question": "জিডিপি (GDP) এর পূর্ণরূপ কী?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "ইসরায়েলি প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু কোন দেশের শাসক?",
       "options": [
-        "ক) Gross Domestic Product",
-        "খ) Gross Daily Product",
-        "গ) General Domestic Product",
-        "ঘ) Gross Development Product"
+        "ক) ফিলিস্তিন",
+        "খ) জর্ডান",
+        "গ) ইসরায়েল",
+        "ঘ) লেবানন"
       ],
-      "answer": "ক) Gross Domestic Product",
-      "explanation": "GDP মানে Gross Domestic Product বা মোট দেশজ উৎপাদন। এটি একটি দেশের অর্থনৈতিক অবস্থা নির্দেশ করে।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "গ) ইসরায়েল",
+      "explanation": "বেনিয়ামিন নেতানিয়াহু ইসরায়েলের প্রধানমন্ত্রী। মধ্যপ্রাচ্যের রাজনৈতিক অস্থিরতায় তার ভূমিকা অত্যন্ত গুরুত্বপূর্ণ।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o"
     },
     {
       "id": 15,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "কৃত্রিম বুদ্ধিমত্তা বা AI-এর ক্ষেত্রে বর্তমানে বিশ্বব্যাপী আলোচিত প্রযুক্তি কোনটি?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "জাতিসংঘের কোন আদালত মিয়ানমারের বিরুদ্ধে রোহিঙ্গা গণহত্যার মামলাটি শুনবে?",
       "options": [
-        "ক) Blockchain",
-        "খ) Machine Learning",
-        "গ) Cloud Computing",
-        "ঘ) Quantum Computing"
+        "ক) ICJ",
+        "খ) ICC",
+        "গ) UN Security Council",
+        "ঘர"
       ],
-      "answer": "খ) Machine Learning",
-      "explanation": "Machine Learning হলো AI-এর একটি গুরুত্বপূর্ণ শাখা। এটি কম্পিউটারকে অভিজ্ঞতা থেকে শিখতে সাহায্য করে।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "ক) ICJ",
+      "explanation": "আইসিজে বা ইন্টারন্যাশনাল কোর্ট অফ জাস্টিস মিয়ানমারের আপত্তগুলো প্রত্যাখ্যান করে মামলাটি পূর্ণাঙ্গভাবে শুনবে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 16,
-      "category": "পরিবেশ",
-      "question": "বিশ্ব জলবায়ু সম্মেলন বা COP বলতে কী বোঝায়?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "পদ্মা সেতুর দুই পাশে কোন রাজনৈতিক দলের নেতাকর্মীরা সড়ক অবরোধ করেছেন?",
       "options": [
-        "ক) COP-21 (Paris Agreement)",
-        "খ) COP-26",
-        "গ) COP-27",
-        "ঘ) উপরের সবগুলো"
+        "ক) বিএনপি",
+        "খ) আওয়ামী লীগ",
+        "গ) জামায়াতে ইসলামী",
+        "ঘ) জাতীয় পার্টি"
       ],
-      "answer": "ঘ) উপরের সবগুলো",
-      "explanation": "COP (Conference of the Parties) হলো জলবায়ু পরিবর্তন বিষয়ক জাতিসংঘের সম্মেলন। প্যারিস চুক্তি (COP21) এর একটি মাইলফলক।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) আওয়ামী লীগ",
+      "explanation": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা অবরোধ করেছেন।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 17,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "জাতিসংঘের সদর দপ্তর কোথায় অবস্থিত?",
+      "question": "গণহত্যা (Genocide) শব্দের সঠিক অর্থ কী?",
       "options": [
-        "ক) জেনেভা",
-        "খ) নিউ ইয়র্ক",
-        "গ) প্যারিস",
-        "ঘ) ওয়াশিংটন ডি.সি."
+        "ক) যুদ্ধ ঘোষণা",
+        "খ) জাতিগত নিধন",
+        "গ) রাজনৈতিক আন্দোলন",
+        "ঘ) অর্থনৈতিক অবরোধ"
       ],
-      "answer": "খ) নিউ ইয়র্ক",
-      "explanation": "জাতিসংঘের প্রধান সদর দপ্তর যুক্তরাষ্ট্রের নিউ ইয়র্ক শহরে অবস্থিত। জেনেভায় এর অনেক সহযোগী সংস্থা রয়েছে।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) জাতিগত নিধন",
+      "explanation": "রোহিঙ্গা গণহত্যার মামলাটি জাতিগত নিধন বা Genocide সংক্রান্ত। এটি আন্তর্জাতিক আইনের একটি গুরুতর অপরাধ।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 18,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "মুক্তিযুদ্ধের সময় বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়েছিল?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "হেজবুল্লাহর প্রধান কার্যক্রম কোন দেশে পরিচালিত হয়?",
       "options": [
-        "ক) ৭টি",
-        "খ) ১০টি",
-        "গ) ১১টি",
-        "ঘ) ১২টি"
+        "ক) সিরিয়া",
+        "খ) লেবানন",
+        "গ) ইয়েমেন",
+        "ঘ) ইরাক"
       ],
-      "answer": "গ) ১১টি",
-      "explanation": "১৯৭১ সালের মহান মুক্তিযুদ্ধে বাংলাদেশকে ১১টি সামরিক সেক্টরে বিভক্ত করা হয়েছিল। এটি বাংলাদেশের ইতিহাসের অন্যতম গুরুত্বপূর্ণ তথ্য।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) লেবানন",
+      "explanation": "হেজবুল্লাহ মূলত লেবানন ভিত্তিক একটি সংগঠন। ইসরায়েল ও লেবাননের সীমান্ত অঞ্চলে এদের সক্রিয়তা বেশি।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o"
     },
     {
       "id": 19,
-      "category": "বিজ্ঞান ও প্রযুক্তি",
-      "question": "৫জি (5G) প্রযুক্তিতে 'G' অক্ষরটি কী নির্দেশ করে?",
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "ঢাকা-খুলনা মহাসড়ক অবরোধের ঘটনাটি কোন জেলায় ঘটেছে?",
       "options": [
-        "ক) Global",
-        "খ) Gigabyte",
-        "গ) Generation",
-        "ঘ) Gravity"
+        "ক) ঢাকা",
+        "খ) যশোর",
+        "গ) গোপালগঞ্জ",
+        "ঘ) খুলনা"
       ],
-      "answer": "গ) Generation",
-      "explanation": "5G মানে হলো 5th Generation (পঞ্চম প্রজন্ম) মোবাইল নেটওয়ার্ক প্রযুক্তি।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "গ) গোপালগঞ্জ",
+      "explanation": "গোপালগঞ্জে ঢাকা-খুলনা মহাসড়ক আটকে বিক্ষোভ প্রদর্শন করেছে নেতাকর্মীরা।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 20,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বাংলাদেশের বৃহত্তম নদী কোনটি?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "K2 পর্বতটি কোন মহাদেশে অবস্থিত?",
       "options": [
-        "ক) পদ্মা",
-        "খ) মেঘনা",
-        "গ) যমুনা",
-        "ঘ) ব্রহ্মপুত্র"
+        "ক) ইউরোপ",
+        "খ) এশিয়া",
+        "গ) আফ্রিকা",
+        "ঘ) দক্ষিণ আমেরিকা"
       ],
-      "answer": "খ) মেঘনা",
-      "explanation": "প্রবাহের দিক বিবেচনায় মেঘনা বাংলাদেশের বৃহত্তম নদী। তবে পদ্মা ও যমুনার সমন্বয়ে ব্রহ্মপুত্র নদ গঠিত হয়।",
-      "source": "General Knowledge",
-      "sourceUrl": ""
+      "answer": "খ) এশিয়া",
+      "explanation": "K2 এশিয়ার কারাকোরাম পর্বতমালায় অবস্থিত। এশিয়ায় বিশ্বের সর্বোচ্চ পর্বতমালা রয়েছে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     }
   ],
   "vocabulary": [
@@ -310,20 +310,8 @@
       "example": "The court is investigating the Rohingya genocide."
     },
     {
-      "word": "Entrepreneurship",
-      "bangla": "উদ্যোক্তা বিষয়ক/উদ্যোক্তা তৈরি",
-      "pronunciation": "অ্যান্ট্রাপ্রেনারশিপ",
-      "example": "IBA is providing training in entrepreneurship."
-    },
-    {
-      "word": "Treacherous",
-      "bangla": "বিপজ্জনক/বিশ্বাসঘাতক",
-      "pronunciation": "ট্রেচারাস",
-      "example": "K2 is a treacherous mountain to climb."
-    },
-    {
       "word": "Summit",
-      "bangla": "চূড়া/শীর্ষ সম্মেলন",
+      "bangla": "চূড়া/শীর্ষ সম্মেলন",
       "pronunciation": "সামিট",
       "example": "Wasfia reached the summit of K2."
     },
@@ -331,37 +319,49 @@
       "word": "Objection",
       "bangla": "আপত্তি",
       "pronunciation": "অবজেকশন",
-      "example": "The court rejected Myanmar's objections."
+      "example": "Myanmar filed an objection to the case."
+    },
+    {
+      "word": "Treacherous",
+      "bangla": "বিপজ্জনক/বিশ্বাসঘাতক",
+      "pronunciation": "ট্রেচারাস",
+      "example": "The mountain climb was treacherous."
     },
     {
       "word": "Assess",
-      "bangla": "মূল্যায়ন করা",
+      "bangla": "মূল্যায়ন করা",
       "pronunciation": "অ্যাসেস",
-      "example": "The minister needs one week to assess the situation."
+      "example": "The minister needs time to assess the situation."
     },
     {
-      "word": "Conflict",
-      "bangla": "সংঘাত/দ্বন্দ্ব",
-      "pronunciation": "কনফ্লিক্ট",
-      "example": "Peacekeepers work to prevent conflict in Lebanon."
+      "word": "Commander",
+      "bangla": "সেনাপ্রধান/অধিনায়ক",
+      "pronunciation": "কমান্ডার",
+      "example": "The military commander was killed in the strike."
     },
     {
-      "word": "Administration",
-      "bangla": "প্রশাসন",
-      "pronunciation": "অ্যাডমিনিস্ট্রেশন",
-      "example": "The university administration took strict action."
+      "word": "Patrol",
+      "bangla": "টহল দেওয়া",
+      "pronunciation": "প্যাট্রোল",
+      "example": "The army is patrolling the expressway."
     },
     {
       "word": "Impose",
       "bangla": "আরোপ করা",
-      "pronunciation": "ইমপোজ",
-      "example": "The government may impose new regulations."
+      "pronunciation": "ইম্পোজ",
+      "example": "The government may impose new restrictions."
     },
     {
-      "word": "Assault",
-      "bangla": "আক্রমণ/ধর্ষণজনিত আক্রমণ",
-      "pronunciation": "অ্যাসল্ট",
-      "example": "The victim was a victim of sexual assault."
+      "word": "Conflict",
+      "bangla": "দ্বন্দ্ব/সংঘাত",
+      "pronunciation": "কনফ্লিক্ট",
+      "example": "There is a constant conflict in the region."
+    },
+    {
+      "word": "Conquer",
+      "bangla": "জয় করা",
+      "pronunciation": "কনকার",
+      "example": "She successfully conquered the mountain."
     }
   ]
 }
