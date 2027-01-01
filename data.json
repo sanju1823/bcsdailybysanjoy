@@ -1,305 +1,305 @@
 {
-  "date": "31 December 2026",
+  "date": "01 January 2027",
   "questions": [
     {
       "id": 1,
-      "category": "অর্থনীতি",
-      "question": "২০২৭ সালেও বিশ্ববাজারে কোন মূল্যবান ধাতুর দাম বৃদ্ধির পূর্বাভাস দেওয়া হচ্ছে?",
-      "options": [
-        "ক) রূপা",
-        "খ) সোনা",
-        "গ) প্লাটিনাম",
-        "ঘ) তামা"
-      ],
-      "answer": "খ) সোনা",
-      "explanation": "বিশ্ববাজারের অর্থনৈতিক পরিস্থিতির কারণে ২০২৭ সালেও সোনার দাম বাড়তি থাকার সম্ভাবনা রয়েছে। BCS এর জন্য স্বর্ণের বাজার ও মুদ্রাস্ফীতির সম্পর্ক গুরুত্বপূর্ণ।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/business/world-business/7vvhi4dyl5"
-    },
-    {
-      "id": 2,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "সম্প্রতি আন্তর্জাতিক অঙ্গনে আরও সংঘাতের পূর্বাভাস দিয়েছেন কোন অঞ্চলের শামানরা?",
-      "options": [
-        "ক) ব্রাজিল",
-        "খ) পেরু",
-        "গ) মেক্সিকো",
-        "ঘ) চিলি"
-      ],
-      "answer": "খ) পেরু",
-      "explanation": "পেরুর শামানরা আন্তর্জাতিক অঙ্গনে আরও সংঘাতের পূর্বাভাস দিয়েছেন। শামানরা মূলত আদিবাসী আধ্যাত্মিক healer বা পুরোহিত হিসেবে পরিচিত।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/video/international/3bkchym7jv"
-    },
-    {
-      "id": 3,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলাটি কোন আন্তর্জাতিক আদালতে চলমান রয়েছে?",
+      "question": "রোহিঙ্গা জনগোষ্ঠীর বিরুদ্ধে গণহত্যার মামলাটি কোন আন্তর্জাতিক আদালতে চলমান রয়েছে?",
       "options": [
         "ক) আইসিসি (ICC)",
         "খ) আইসিজে (ICJ)",
-        "গ) জাতিসংঘ নিরাপত্তা পরিষদ",
-        "ঘ) ইউরোপীয় আদালত"
+        "গ) ইউনেস্কো (UNESCO)",
+        "ঘ) আন্তর্জাতিক শ্রম সংস্থা (ILO)"
       ],
       "answer": "খ) আইসিজে (ICJ)",
-      "explanation": "রোহিঙ্গা গণহত্যা মামলাটি আন্তর্জাতিক বিচার আদালতে (ICJ) বিচারপ্রক্রিয়াধীন। ICJ হলো জাতিসংঘের প্রধান বিচার বিভাগীয় অঙ্গ।",
+      "explanation": "রোহিঙ্গা গণহত্যার মামলাটি আন্তর্জাতিক বিচার আদালতে (ICJ) চলমান রয়েছে। ICJ হলো জাতিসংঘের প্রধান বিচার বিভাগীয় অঙ্গ।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
-      "id": 4,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বর্তমানে বাংলাদেশের বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী হিসেবে দায়িত্ব পালন করছেন কে?",
+      "id": 2,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "সম্প্রতি কে-টু (K2) শৃঙ্গ জয়ী প্রথম বাংলাদেশী পর্বতারোহী কে?",
       "options": [
-        "ক) আমানুর রহমান",
-        "খ) নাসরুল হামিদ",
-        "গ) তানজিম আহমেদ",
-        "ঘ) আসিফ মাহমুদ"
+        "ক) তামান্না ইসলাম",
+        "খ) ওয়াসফিয়া নাজরিন",
+        "গ) মরিয়ম বেগম",
+        "ঘ) সারা ইসলাম"
       ],
-      "answer": "খ) নাসরুল হামিদ",
-      "explanation": "নাসরুল হামিদ বর্তমানে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
-    },
-    {
-      "id": 5,
-      "category": "খেলাধুলা",
-      "question": "কে বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বতশৃঙ্গ K2 জয় করা প্রথম বাংলাদেশি?",
-      "options": [
-        "ক) নিশাত মজুমদার",
-        "খ) ওয়াসফিয়া নাজরিন",
-        "গ) এনামুল হক",
-        "ঘ paired) আব্দুল্লাহ আল মামুন"
-      ],
-      "answer": "খ) ওয়াসফিয়া নাজরিন",
-      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের K2 পর্বত জয় করা প্রথম বাংলাদেশি পর্বতারোহী। K2 হলো বিশ্বের দ্বিতীয় সর্বোচ্চ পর্বত।",
+      "answer": "খ) ওয়াসফিয়া নাজরিন",
+      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের কে-টু শৃঙ্গ জয়ী প্রথম বাংলাদেশী হয়েছেন। K2 বিশ্বের দ্বিতীয় উচ্চতম পর্বতশৃঙ্গ।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
-      "id": 6,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "ইউক্রেন ও রাশিয়ার মধ্যে দ্বিতীয় দফায় কত ঘণ্টার যুদ্ধবিরতি কার্যকর হওয়ার ঘোষণা দেওয়া হয়েছে?",
+      "id": 3,
+      "category": "পরিবেশ",
+      "question": "সম্প্রতি ভারত-শাসিত কাশ্মীরে তুষারধসের (Avalanche) ফলে কতজন মানুষের মৃত্যু হয়েছে?",
       "options": [
-        "ক) ১২ ঘণ্টা",
-        "খ) ২৪ ঘণ্টা",
-        "গ) ৪৮ ঘণ্টা",
-        "ঘ) ৭২ ঘণ্টা"
+        "ক) ৫০ জন",
+        "খ) ৬৫ জন",
+        "গ) ৮০ জন",
+        "ঘ) ১০০ জন"
       ],
-      "answer": "গ) ৪৮ ঘণ্টা",
-      "explanation": "ইউক্রেন ও রাশিয়ার মধ্যে দ্বিতীয় দফায় ৪৮ ঘণ্টার যুদ্ধবিরতি কার্যকর হয়েছে যা পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত চলবে।",
+      "answer": "খ) ৬৫ জন",
+      "explanation": "কাশ্মীরে ২৬ ও ২৭শে ডিসেম্বরের মধ্যবর্তী রাতে তুষারধসের ফলে ৬৫ জনের মৃত্যু হয়েছে। তুষারধস হলো তুষার বা বরফের স্তূপের আকস্মিক পতন।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cmg441rl10zzo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cqn00w05yg52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 4,
+      "category": "অর্থনীতি",
+      "question": "যুক্তরাষ্ট্র সম্প্রতি কানাডীয় যানবাহনের ওপর কত শতাংশ শুল্ক (Tariff) বৃদ্ধির ঘোষণা দিয়েছে?",
+      "options": [
+        "ক) ৫%",
+        "খ) ১০%",
+        "গ) ১৫%",
+        "ঘ) ২০%"
+      ],
+      "answer": "খ) ১০%",
+      "explanation": "যুক্তরাষ্ট্র কানাডায় তৈরি যানবাহনের ওপর ১০ শতাংশ শুল্ক বৃদ্ধির সিদ্ধান্ত নিয়েছে। শুল্ক বা Tariff হলো আমদানিকৃত পণ্যের ওপর আরোপিত কর।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 5,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "রোহিঙ্গা জনগোষ্ঠীর ওপর গণহত্যার অভিযোগের ক্ষেত্রে কোন দেশটির আপত্তি আন্তর্জাতিক আদালত প্রত্যাখ্যান করেছে?",
+      "options": [
+        "ক) বাংলাদেশ",
+        "খ) মিয়ানমার",
+        "গ) থাইল্যান্ড",
+        "ঘ) ভারত"
+      ],
+      "answer": "খ) মিয়ানমার",
+      "explanation": "রোহিঙ্গা গণহত্যা সংক্রান্ত মামলায় মিয়ানমারের আপত্তি প্রত্যাখ্যান করেছে আন্তর্জাতিক আদালত।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
+    },
+    {
+      "id": 6,
+      "category": "বাংলাদেশ বিষয়াবলি",
+      "question": "বিদ্যুৎ ও জ্বালানি সংক্রান্ত পরিস্থিতি মূল্যায়নের জন্য রাষ্ট্রপ্রতিমন্ত্রী কত সময় চেয়েছেন?",
+      "options": [
+        "ক) ৩ দিন",
+        "খ) ১ সপ্তাহ",
+        "গ) ২ সপ্তাহ",
+        "ঘ) ১ মাস"
+      ],
+      "answer": "খ) ১ সপ্তাহ",
+      "explanation": "বিদ্যুৎ বিভাগ কর্তৃক দেশজুড়ে নির্ধারিত সময়সূচী অনুযায়ী বিদ্যুৎ বিভ্রাট করতে না পারায় রাষ্ট্রমন্ত্রী নাসরুল হামিদ ১ সপ্তাহ সময় চেয়েছেন।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
     },
     {
       "id": 7,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বাংলাদেশে অবৈধ অস্ত্র উদ্ধারসহ অপরাধ দমনে আইনশৃঙ্খলা রক্ষাকারী কোন বাহিনীগুলো যৌথ অভিযানে অংশ নিচ্ছে?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "বিশ্বের দ্বিতীয় উচ্চতম পর্বত কোনটি?",
       "options": [
-        "ক) সেনাবাহিনী ও বিজিবি",
-        "খ) পুলিশ ও এসআরবি",
-        "গ) গোয়েন্দা সংস্থা ও পুলিশ",
-        "ঘ) উপরের সবগুলো"
+        "ক) মাউন্ট এভারেস্ট",
+        "খ) কে-টু (K2)",
+        "গ) কাঞ্চনজঙ্ঘা",
+        "ঘ) লোটসে"
       ],
-      "answer": "ঘ) উপরের সবগুলো",
-      "explanation": "বিএনপি সরকারের অধীনে আইনশৃঙ্খলা রক্ষায় সেনাবাহিনী, বিজিবি, পুলিশ, এসআরবি এবং গোয়েন্দা সংস্থাগুলো যৌথ অভিযান চালাচ্ছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crgjj5j331lwo?at_medium=RSS&at_campaign=rss"
+      "answer": "খ) কে-টু (K2)",
+      "explanation": "কে-টু (K2) বিশ্বের দ্বিতীয় উচ্চতম পর্বত। এটি পাকিস্তান ও চীন সীমান্তে অবস্থিত।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 8,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা ইস্যুতে মিয়ানমারের কোন আপত্তিটি আন্তর্জাতিক আদালত (World Court) প্রত্যাখ্যান করেছে?",
+      "question": "রোহিঙ্গা জনগোষ্ঠীর বিরুদ্ধে চলমান গণহত্যার মামলাটি কোন আন্তর্জাতিক আইনের অধীনে পরিচালিত হচ্ছে?",
       "options": [
-        "ক) jurisdictional objection",
-        "খ) evidence objection",
-        "গ) witness objection",
-        "ঘ) treaty objection"
+        "ক) জেনেভা কনভেনশন",
+        "খ) গণহত্যা সংক্রান্ত কনভেনশন",
+        "গ) মানবাধিকার সনদ",
+        "ঘ) সমুদ্র আইন"
       ],
-      "answer": "ক) jurisdictional objection",
-      "explanation": "বিশ্ব আদালত মিয়ানমারের আপত্তি প্রত্যাখ্যান করে রোহিঙ্গা গণহত্যা মামলাটি পূর্ণাঙ্গভাবে শোনার পথ প্রশস্ত করেছে।",
+      "answer": "খ) গণহত্যা সংক্রান্ত কনভেনশন",
+      "explanation": "রোহিঙ্গা গণহত্যা মামলাটি মূলত গণহত্যা সংক্রান্ত আন্তর্জাতিক আইনি কাঠামোর অধীনে পরিচালিত হচ্ছে।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 9,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বাংলাদেশে বর্তমানে অপরাধ দমনে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর মধ্যে 'SRB' এর পূর্ণরূপ কী?",
+      "question": "বছরে রাজনৈতিক সহিংসতায় নিহত ও মবে (Mob) নিহতদের মোট সংখ্যা কত?",
       "options": [
-        "ক) Special Reserve Battalion",
-        "খ) Special Response Battalion",
-        "গ) Security Response Bureau",
-        "ঘ) Strategic Response Body"
+        "ক) ১৪৭ ও ১১৩",
+        "খ) ১৫০ ও ১২০",
+        "গ) ১৩০ ও ১০০",
+        "ঘ) ১৬০ ও ১২০"
       ],
-      "answer": "খ) Special Response Battalion",
-      "explanation": "যৌথ অভিযানে স্পেশাল রেসপন্স ব্যাটালিয়ন (SRB) অংশ নিচ্ছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crgjj5j331lwo?at_medium=RSS&at_campaign=rss"
+      "answer": "ক) ১৪৭ ও ১১৩",
+      "explanation": "প্রতিবেদন অনুযায়ী বছরজুড়ে রাজনৈতিক সহিংসতায় ১৪৭ জন এবং মব ভায়োলেন্স বা গণপিটুনিতে ১১৩ জন নিহত হয়েছে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/video/bangladesh/4rxc27ljyo"
     },
     {
       "id": 10,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "K2 পর্বতশৃঙ্গটি কোন দেশে অবস্থিত?",
+      "question": "সম্প্রতি কানাডীয় যানবাহনের ওপর শুল্ক বৃদ্ধির ফলে কোন অঞ্চলের বাণিজ্য যুদ্ধের সম্ভাবনা তৈরি হয়েছে?",
+      "options": [
+        "ক) ইউরোপীয় ইউনিয়ন",
+        "খ) উত্তর আমেরিকা",
+        "গ) এশীয় প্রশান্ত মহাসাগরীয়",
+        "ঘ) দক্ষিণ আমেরিকা"
+      ],
+      "answer": "খ) উত্তর আমেরিকা",
+      "explanation": "যুক্তরাষ্ট্র ও কানাডার মধ্যে শুল্ক বৃদ্ধির সিদ্ধান্তের ফলে সমগ্র উত্তর আমেরিকার অটোমোবাইল খাতে বাণিজ্য যুদ্ধের ইঙ্গিত মিলেছে।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 11,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "বাংলাদেশ বর্তমানে তার পররাষ্ট্রনীতিতে কোন ধরনের প্রবণতা দেখাচ্ছে?",
+      "options": [
+        "ক) একতরফা নির্ভরতা",
+        "খ) বহুমুখী সম্পর্ক ও বৈশ্বিক বন্ধুত্ব বৃদ্ধি",
+        "গ) বিচ্ছিন্নতাবাদ",
+        "ঘ) শুধু প্রতিবেশী দেশের ওপর নির্ভরতা"
+      ],
+      "answer": "খ) বহুমুখী সম্পর্ক ও বৈশ্বিক বন্ধুত্ব বৃদ্ধি",
+      "explanation": "বাংলাদেশ কেবল একটি দেশের ওপর নির্ভর না করে বিশ্বের অন্যান্য দেশের সঙ্গেও সম্পর্ক বাড়াচ্ছে।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cm5yy4nx2lngo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 12,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "কে-টু (K2) পর্বতটি কোন দেশে অবস্থিত?",
       "options": [
         "ক) নেপাল",
-        "খ) চীন",
+        "খ) ভারত",
         "গ) পাকিস্তান",
-        "ঘ) ভারত"
+        "ঘ) ভুটান"
       ],
       "answer": "গ) পাকিস্তান",
-      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের K2 পর্বত জয় করেছেন। K2 কারাকোরাম পর্বতমালায় অবস্থিত।",
+      "explanation": "ওয়াসফিয়া নাজরিন পাকিস্তানের কে-টু পর্বত জয় করেছেন।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
-      "id": 11,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "সাম্প্রতিক সময়ের বিক্ষোভ-সহিংসতায় জড়িতদের গ্রেফতারের জন্য কোন ধরণের অভিযানের খবর প্রাধান্য পাচ্ছে?",
-      "options": [
-        "ক) একক অভিযান",
-        "খ) যৌথ অভিযান",
-        "গ) আন্তর্জাতিক অভিযান",
-        "ঘ) স্থানীয় অভিযান"
-      ],
-      "answer": "খ) যৌথ অভিযান",
-      "explanation": "ঢাকা থেকে প্রকাশিত সংবাদ অনুযায়ী, সাম্প্রতিক সহিংসতায় জড়িতদের দ্রুত গ্রেফতারের জন্য যৌথ অভিযানের খবর গুরুত্ব পাচ্ছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cw5yyggj30dvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": 12,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বিদ্যুৎ বিভ্রাট বা লোডশেডিং সাময়িকভাবে নিয়ন্ত্রণের জন্য বিদ্যুৎ বিভাগ কী পদক্ষেপ নিতে চেয়েছিল?",
-      "options": [
-        "ক) বিদ্যুৎ উৎপাদন বাড়ানো",
-        "খ) এলাকা ভিত্তিক বিদ্যুৎ বিভ্রাট (Schedule-wise power cuts)",
-        "গ) নতুন বিদ্যুৎ কেন্দ্র স্থাপন",
-        "ঘ tired) জ্বালানি আমদানি বাড়ানো"
-      ],
-      "answer": "খ) এলাকা ভিত্তিক বিদ্যুৎ বিভ্রাট (Schedule-wise power cuts)",
-      "explanation": "বিদ্যুৎ বিভাগ সারা দেশে শিডিউল অনুযায়ী বিদ্যুৎ বিভ্রাট বা লোডশেডিং করতে না পারায় প্রতিমন্ত্রী এক সপ্তাহের সময় চেয়েছেন।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
-    },
-    {
       "id": 13,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বাংলাদেশ-ভারত সম্পর্কের বর্তমান প্রেক্ষাপটে কোন বিষয়টিকে উদ্বেগের কারণ হিসেবে দেখা হচ্ছে?",
+      "question": "যুক্তরাষ্ট্রের শাসনামলে কোনো শাসনব্যবস্থা পরিবর্তনের পরিণতি সম্পর্কে কোন দেশের দৃষ্টিভঙ্গি নিয়ে আলোচনা করা হয়েছে?",
       "options": [
-        "ক) বাণিজ্য ঘাটতি",
-        "খ) সীমান্ত সন্দেহ-অবিশ্বাস",
-        "গ) ভিসা জটিলতা",
-        "ঘ) জলবায়ু পরিবর্তন"
+        "ক) চীন",
+        "খ) যুক্তরাষ্ট্র",
+        "গ) রাশিয়া",
+        "ঘ मैटर"
       ],
-      "answer": "খ) সীমান্ত সন্দেহ-অবিশ্বাস",
-      "explanation": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার সীমান্ত পর্যন্ত আসার ঘটনার প্রেক্ষাপটে ভারতের প্রতি বাংলাদেশের সন্দেহ-অবিশ্বাস বৃদ্ধি পেয়েছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo?at_medium=RSS&at_campaign=rss"
+      "answer": "খ) যুক্তরাষ্ট্র",
+      "explanation": "শাসক বদলানোর রাজনৈতিক পরিণতি সম্পর্কে যুক্তরাষ্ট্রের দৃষ্টিভঙ্গি নিয়ে সংবাদ প্রতিবেদন প্রকাশিত হয়েছে।",
+      "source": "প্রথম আলো",
+      "sourceUrl": "https://www.prothomalo.com/opinion/column/8lg7p8ds7w"
     },
     {
       "id": 14,
       "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বর্ডার গার্ড বাংলাদেশ (BGB) মূলত কোন কাজে নিয়োজিত?",
+      "question": "বাংলাদেশে বিদ্যুৎ ও জ্বালানি মন্ত্রণালয়ের বর্তমান দায়িত্বপ্রাপ্ত রাষ্ট্রমন্ত্রী কে?",
       "options": [
-        "ক) অভ্যন্তরীণ আইনশৃঙ্খলা রক্ষা",
-        "খ) সীমান্ত সুরক্ষা ও চোরাচালান রোধ",
-        "গ) নৌ-নিরাপত্তা",
-        "ঘ tired) বিমান হামলা প্রতিরোধ"
+        "ক) আমানুর রহমান",
+        "খ) নাসরুল হামিদ",
+        "গ) আসিফ আহমেদ",
+        "ঘ) তানভীর আহমেদ"
       ],
-      "answer": "খ) সীমান্ত সুরক্ষা ও চোরাচালান রোধ",
-      "explanation": "BGB বাংলাদেশের সীমান্ত রক্ষাকারী বাহিনী। যৌথ অভিযানে এরা সক্রিয় ভূমিকা রাখছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crgjj5j331lwo?at_medium=RSS&at_campaign=rss"
+      "answer": "খ) নাসরুল হামিদ",
+      "explanation": "নাসরুল হামিদ বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিষয়ক প্রতিমন্ত্রী।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976"
     },
     {
       "id": 15,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "ইউক্রেন-রাশিয়া যুদ্ধবিরতিটি কোন তারিখ পর্যন্ত কার্যকর থাকার কথা জানানো হয়েছে?",
+      "question": "রোহিঙ্গা সংকট মোকাবিলায় কোন আন্তর্জাতিক সংস্থা বা আদালত সরাসরি ভূমিকা রাখছে?",
       "options": [
-        "ক) ৩১শে ডিসেম্বর",
-        "খ) পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত",
-        "গ) ১৫ই জানুয়ারি",
-        "ঘ tired) ১০ই জানুয়ারি"
+        "ক) জাতিসংঘ",
+        "খ) ওয়ার্ল্ড কোর্ট (ICJ)",
+        "গ) ইউরোপীয় ইউনিয়ন",
+        "ঘ) সাউথ এশিয়ান ইউনিয়ন"
       ],
-      "answer": "খ) পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত",
-      "explanation": "দ্বিতীয় দফায় কার্যকর হওয়া যুদ্ধবিরতিটি পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত চলবে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cmg441rl10zzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": 16,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "চট্টগ্রাম বিশ্ববিদ্যালয়ে (CU) সম্প্রতি কী ধরণের অপরাধের ঘটনা ঘটেছে?",
-      "options": [
-        "ক) মাদক চোরাচালান",
-        "খ) যৌন নিপীড়ন/Molestation",
-        "গ) চুরি",
-        "ঘ tired) রাজনৈতিক সংঘর্ষ"
-      ],
-      "answer": "খ) যৌন নিপীড়ন/Molestation",
-      "explanation": "চট্টগ্রাম বিশ্ববিদ্যালয়ের প্রশাসন একজন ছাত্রীকে যৌন নিপীড়নের ঘটনায় জড়িত দুই ব্যক্তিকে শনাক্ত করেছে।",
-      "source": "ডেইলি স্টার",
-      "sourceUrl": "https://www.thedailystar.net/youth/education/campus/news/cu-admin-identifies-2-molesters-3076956"
-    },
-    {
-      "id": 17,
-      "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "রোহিঙ্গা ইস্যু কোন আন্তর্জাতিক আইনের অধীনে আলোচিত হচ্ছে?",
-      "options": [
-        "ক) মানবাধিকার আইন",
-        "খ) গণহত্যা আইন (Genocide Law)",
-        "গ) সমুদ্র আইন",
-        "ঘ tired) শরণার্থী আইন"
-      ],
-      "answer": "খ) গণহত্যা আইন (Genocide Law)",
-      "explanation": "রোহিঙ্গা সংখ্যালঘুদের প্রতি আচরণের প্রেক্ষিতে রোহিঙ্গা গণহত্যা (Genocide) মামলাটি আন্তর্জাতিক আদালতে চলছে।",
+      "answer": "খ) ওয়ার্ল্ড কোর্ট (ICJ)",
+      "explanation": "বিশ্ব আদালত বা ICJ রোহিঙ্গা গণহত্যার মামলার শুনানির পথ প্রশস্ত করেছে।",
       "source": "ডেইলি স্টার",
       "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
-      "id": 18,
+      "id": 16,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "বিশ্ববাজারে সোনার দামের অস্থিরতা সাধারণত কোনটির সাথে সম্পর্কিত?",
+      "question": "জম্মু ও কাশ্মীরের ভৌগোলিক অবস্থান কোন অঞ্চলের অন্তর্গত?",
       "options": [
-        "ক) মুদ্রাস্ফীতি",
-        "খ) জনসংখ্যা বৃদ্ধি",
-        "গ) কৃষি উৎপাদন",
-        "ঘ tired) কারিগরি উন্নয়ন"
+        "ক) দক্ষিণ এশিয়া",
+        "খ) মধ্য এশিয়া",
+        "গ) মধ্যপ্রাচ্য",
+        "ঘ) পূর্ব এশিয়া"
       ],
-      "answer": "ক) মুদ্রাস্ফীতি",
-      "explanation": "বিশ্ববাজারে সোনার দাম এবং মুদ্রাস্ফীতির মধ্যে গভীর সম্পর্ক রয়েছে।",
-      "source": "প্রথম আলো",
-      "sourceUrl": "https://www.prothomalo.com/business/world-business/7vvhi4dyl5"
+      "answer": "ক) দক্ষিণ এশিয়া",
+      "explanation": "কাশ্মীর দক্ষিণ এশিয়ার একটি বিতর্কিত অঞ্চল যা ভারত ও পাকিস্তান দ্বারা নিয়ন্ত্রিত।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cqn00w05yg52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 17,
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "যুক্তরাষ্ট্রের ট্রাম্প প্রশাসনের সিদ্ধান্তের ফলে কোন প্রতিবেশী দেশের সাথে বাণিজ্য যুদ্ধের ঝুঁকি বাড়ছে?",
+      "options": [
+        "ক) মেক্সিকো",
+        "খ) কানাডা",
+        "গ) ব্রাজিল",
+        "ঘ) আর্জেন্টিনা"
+      ],
+      "answer": "খ) কানাডা",
+      "explanation": "কানাডায় তৈরি যানবাহনের ওপর যুক্তরাষ্ট্রের শুল্ক বৃদ্ধির ফলে কানাডার সাথে বাণিজ্য যুদ্ধের ইঙ্গিত পাওয়া যাচ্ছে।",
+      "source": "বিবিসি বাংলা",
+      "sourceUrl": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 18,
+      "category": "খেলাধুলা",
+      "question": "পর্বতারোহণে কে-টু (K2) জয় করা কোন দেশের জাতীয় বীর হিসেবে বিবেচিত হচ্ছেন?",
+      "options": [
+        "ক) পাকিস্তান",
+        "খ) বাংলাদেশ",
+        "গ) নেপাল",
+        "ঘ) চীন"
+      ],
+      "answer": "খ) বাংলাদেশ",
+      "explanation": "ওয়াসফিয়া নাজরিন কে-টু জয় করে বাংলাদেশের জন্য একটি গৌরব অর্জন করেছেন।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/wasfia-first-bangladeshi-conquer-k2-3076981"
     },
     {
       "id": 19,
-      "category": "বাংলাদেশ বিষয়াবলি",
-      "question": "বাংলাদেশ সরকারের বর্তমান আইনশৃঙ্খলা রক্ষায় কোন সংস্থাটি গোয়েন্দা ভূমিকা পালন করছে?",
+      "category": "আন্তর্জাতিক বিষয়াবলি",
+      "question": "রোহিঙ্গা বিষয়ক মামলায় মিয়ানমারের কোন ধরনের আপত্তি আদালত নাকচ করেছে?",
       "options": [
-        "ক) বিজিবি",
-        "খ) গোয়েন্দা সংস্থা (Intelligence Agencies)",
-        "গ) পুলিশ",
-        "ঘ tired) এসআরবি"
+        "ক) এলাকা সংক্রান্ত",
+        "খ) আইনি পদ্ধতি সংক্রান্ত (Objections)",
+        "গ) সাক্ষ্য সংক্রান্ত",
+        "ঘ) সময়সীমা সংক্রান্ত"
       ],
-      "answer": "খ) গোয়েন্দা সংস্থা (Intelligence Agencies)",
-      "explanation": "যৌথ অভিযানে পুলিশ ও বিজিবি-র পাশাপাশি গোয়েন্দা সংস্থাও অংশ নিচ্ছে।",
-      "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/crgjj5j331lwo?at_medium=RSS&at_campaign=rss"
+      "answer": "খ) আইনি পদ্ধতি সংক্রান্ত (Objections)",
+      "explanation": "বিশ্ব আদালত মিয়ানমারের পক্ষ থেকে উত্থাপিত আইনি আপত্তিগুলো প্রত্যাখ্যান করেছে।",
+      "source": "ডেইলি স্টার",
+      "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971"
     },
     {
       "id": 20,
       "category": "আন্তর্জাতিক বিষয়াবলি",
-      "question": "যুদ্ধবিরতির (Ceasefire) মূল উদ্দেশ্য কী?",
+      "question": "সম্প্রতি কোন অঞ্চলের তুষারধসে বড় ধরনের জানমালের ক্ষয়ক্ষতি হয়েছে?",
       "options": [
-        "ক) যুদ্ধ জয় করা",
-        "খ) সাময়িকভাবে যুদ্ধ বন্ধ রাখা",
-        "গ) নতুন অস্ত্র তৈরি",
-        "ঘ tired) সীমানা পরিবর্তন"
+        "ক) হিমালয়",
+        "খ) ভারত-শাসিত কাশ্মীর",
+        "গ) আল্পস",
+        "ঘ) আন্দিজ"
       ],
-      "answer": "খ) সাময়িকভাবে যুদ্ধ বন্ধ রাখা",
-      "explanation": "যুদ্ধবিরতি বা Ceasefire হলো সংঘাতময় পরিস্থিতিতে সাময়িকভাবে লড়াই বন্ধ রাখা।",
+      "answer": "খ) ভারত-শাসিত কাশ্মীর",
+      "explanation": "ভারত-শাসিত কাশ্মীরে তুষারধসের কারণে ৬৫ জন প্রাণ হারিয়েছেন।",
       "source": "বিবিসি বাংলা",
-      "sourceUrl": "https://www.bbc.com/bengali/articles/cmg441rl10zzo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.com/bengali/articles/cqn00w05yg52o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "vocabulary": [
@@ -307,61 +307,61 @@
       "word": "Genocide",
       "bangla": "গণহত্যা",
       "pronunciation": "জেনোসাইড",
-      "example": "The court is investigating the genocide."
+      "example": "The court is investigating the genocide case."
     },
     {
-      "word": "Ceasefire",
-      "bangla": "যুদ্ধবিরতি",
-      "pronunciation": "সীজফায়ার",
-      "example": "A 48-hour ceasefire has been announced."
+      "word": "Tariff",
+      "bangla": "শুল্ক",
+      "pronunciation": "ট্যারিফ",
+      "example": "The government increased the tariff on imported cars."
     },
     {
-      "word": "Summit",
-      "bangla": "চূড়া/শীর্ষ সম্মেলন",
-      "pronunciation": "সামিট",
-      "example": "She reached the summit of K2."
-    },
-    {
-      "word": "Conflict",
-      "bangla": "সংঘাত",
-      "pronunciation": "কনফ্লিক্ট",
-      "example": "There is a risk of international conflict."
-    },
-    {
-      "word": "Objection",
-      "bangla": "আপত্তি",
-      "pronunciation": "অবজেকশন",
-      "example": "The court rejected Myanmar's objection."
-    },
-    {
-      "word": "Assault",
-      "bangla": "আক্রমণ/নিপীড়ন",
-      "pronunciation": "অ্যাসল্ট",
-      "example": "The administration identified the assault cases."
-    },
-    {
-      "word": "Assess",
-      "bangla": "মূল্যায়ন করা",
-      "pronunciation": "অ্যাসেস",
-      "example": "They need time to assess the situation."
-    },
-    {
-      "word": "Treacherous",
-      "bangla": "বিপজ্জনক/বিশ্বাসঘাতক",
-      "pronunciation": "ট্রেচারাস",
-      "example": "K2 is a treacherous mountain."
-    },
-    {
-      "word": "Conquer",
-      "bangla": "জয় করা",
-      "pronunciation": "কনকার",
-      "example": "He was the first to conquer the peak."
+      "word": "Avalanche",
+      "bangla": "তুষারধস",
+      "pronunciation": "অ্যাভাল্যাঞ্চ",
+      "example": "A massive avalanche hit the mountain village."
     },
     {
       "word": "Diplomacy",
       "bangla": "কূটনীতি",
       "pronunciation": "ডিপ্লোম্যাসি",
-      "example": "Diplomacy is key to solving international issues."
+      "example": "Bangladesh is strengthening its diplomacy."
+    },
+    {
+      "word": "Objection",
+      "bangla": "আপত্তি",
+      "pronunciation": "অবজেকশন",
+      "example": "The court rejected the objections."
+    },
+    {
+      "word": "Conquer",
+      "bangla": "জয় করা",
+      "pronunciation": "কনকার",
+      "example": "He wanted to conquer the highest peak."
+    },
+    {
+      "word": "Assault",
+      "bangla": "আক্রমণ/নিপীড়ন",
+      "pronunciation": "অ্যাসাল্ট",
+      "example": "The student was a victim of assault."
+    },
+    {
+      "word": "Assess",
+      "bangla": "মূল্যায়ন করা",
+      "pronunciation": "অ্যাসেস",
+      "example": "We need time to assess the situation."
+    },
+    {
+      "word": "Treacherous",
+      "bangla": "বিপজ্জনক/বিশ্বাসঘাতক",
+      "pronunciation": "ট্রেচারাস",
+      "example": "The mountaineer faced treacherous conditions."
+    },
+    {
+      "word": "Regime change",
+      "bangla": "শাসনব্যবস্থা পরিবর্তন",
+      "pronunciation": "রেজিম চেঞ্জ",
+      "example": "The country is facing discussions on regime change."
     }
   ]
 }
